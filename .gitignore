@@ -45,3 +45,8 @@ venv/
 
 # OS
 .DS_Store
+
+# Advent of Code: puzzle inputs, puzzle text and scratch work (AoC asks that these not be published)
+2026/**/input.txt
+2026/**/problem.md
+2026/**/scratch/

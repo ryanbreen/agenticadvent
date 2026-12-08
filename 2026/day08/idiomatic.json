@@ -1,0 +1,67 @@
+{
+  "judge": "gpt-6.2-sol",
+  "arm64": {
+    "score": 8,
+    "notes": "The routines follow Darwin calling conventions and document their register contracts, with a fixed password buffer that can silently truncate output."
+  },
+  "c": {
+    "score": 8,
+    "notes": "Static helpers, width-limited scanning, and explicit cleanup are idiomatic C, with the password buffer unnecessarily tied to the seed limit."
+  },
+  "cpp": {
+    "score": 8,
+    "notes": "RAII streams and a reserved string fit modern C++, with unchecked stream extraction the main rough edge."
+  },
+  "rust": {
+    "score": 8,
+    "notes": "Borrowed byte slices, pattern matching, and iterator collection are idiomatic Rust, with parsing that loses the distinction between invalid numbers and missing fields."
+  },
+  "zig": {
+    "score": 9,
+    "notes": "Borrowed slices, explicit allocation and cleanup, and error propagation through a buffered writer are idiomatic Zig."
+  },
+  "go": {
+    "score": 8,
+    "notes": "The scanner, explicit error returns, and preallocated byte slice read naturally in Go, with the large offset making the use of int architecture-dependent."
+  },
+  "java": {
+    "score": 9,
+    "notes": "Private static helpers, NIO file reading, and a pre-sized StringBuilder make this a natural Java command-line solution."
+  },
+  "node": {
+    "score": 8,
+    "notes": "The ES module uses familiar Node APIs, with avoidable indirection in the file path setup and the wrappers around each password call."
+  },
+  "python": {
+    "score": 9,
+    "notes": "Path objects, exact integer arithmetic with isqrt, and a generator passed to join make the script compact and idiomatic."
+  },
+  "ruby": {
+    "score": 9,
+    "notes": "Regex capture indexing, the built-in integer square root, modifier loops, and block-based string assembly make the solution read naturally in Ruby."
+  },
+  "php": {
+    "score": 8,
+    "notes": "Strict types, array destructuring, and native string operations fit PHP well, with file-read failures left to surface through the parser call."
+  },
+  "perl": {
+    "score": 9,
+    "notes": "Lexical filehandles, a hash slice, modifier loops, and join with map make the script recognizably idiomatic Perl."
+  },
+  "bash": {
+    "score": 7,
+    "notes": "Arithmetic contexts and substring expansion are natural Bash, with a shared REPLY variable that makes the nested helpers harder to follow."
+  },
+  "clojure": {
+    "score": 9,
+    "notes": "Map destructuring, loop and recur, and a sequence comprehension make the solution read naturally in Clojure."
+  },
+  "lisp": {
+    "score": 9,
+    "notes": "Multiple values, with-open-file, and a result-returning dotimes loop make effective use of Common Lisp idioms."
+  },
+  "coldfusion": {
+    "score": 7,
+    "notes": "The CFML built-ins suit the input parsing and substring lookups, with template-scoped state and a Java StringBuilder making the solver less native to CFML."
+  }
+}

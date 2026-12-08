@@ -1,0 +1,333 @@
+{
+  "year": 2026,
+  "day": 5,
+  "title": "Rhythmic Factory",
+  "stars": 2,
+  "answers": {
+    "part1": "18827",
+    "part2": "40752998"
+  },
+  "languages": [
+    {
+      "id": "arm64",
+      "name": "ARM64 Assembly",
+      "status": "solved",
+      "part1": "18827",
+      "part2": "40752998",
+      "correct": {
+        "part1": true,
+        "part2": true
+      },
+      "runtimeMs": 6.48,
+      "memoryMB": 1.86,
+      "loc": 338,
+      "idiomatic": {
+        "score": 8,
+        "judge": "gpt-6.2-sol",
+        "notes": "The documented register conventions, paired loads and stores, and branch table read like idiomatic AArch64, though the fixed state buffer has no bounds check."
+      },
+      "source": "2026/day05/arm64/solution.s"
+    },
+    {
+      "id": "c",
+      "name": "C",
+      "status": "solved",
+      "part1": "18827",
+      "part2": "40752998",
+      "correct": {
+        "part1": true,
+        "part2": true
+      },
+      "runtimeMs": 5.35,
+      "memoryMB": 1.83,
+      "loc": 130,
+      "idiomatic": {
+        "score": 7,
+        "judge": "gpt-6.2-sol",
+        "notes": "The enum, switch, and qsort comparator are conventional C, though the unchecked malloc and comma-expression loop body make the code less robust and readable."
+      },
+      "source": "2026/day05/c/solution.c"
+    },
+    {
+      "id": "cpp",
+      "name": "C++",
+      "status": "solved",
+      "part1": "18827",
+      "part2": "40752998",
+      "correct": {
+        "part1": true,
+        "part2": true
+      },
+      "runtimeMs": 7.97,
+      "memoryMB": 1.84,
+      "loc": 125,
+      "idiomatic": {
+        "score": 7,
+        "judge": "gpt-6.2-sol",
+        "notes": "Scoped enums, RAII streams, and standard containers fit C++17, but the digit replacement loop constructs a temporary string just to compare each character."
+      },
+      "source": "2026/day05/cpp/solution.cpp"
+    },
+    {
+      "id": "rust",
+      "name": "Rust",
+      "status": "solved",
+      "part1": "18827",
+      "part2": "40752998",
+      "correct": {
+        "part1": true,
+        "part2": true
+      },
+      "runtimeMs": 6.89,
+      "memoryMB": 2.69,
+      "loc": 74,
+      "idiomatic": {
+        "score": 9,
+        "judge": "gpt-6.2-sol",
+        "notes": "The Button enum, FromStr implementation, and use of Option with checked arithmetic give parsing and execution a natural Rust structure."
+      },
+      "source": "2026/day05/rust/src/main.rs"
+    },
+    {
+      "id": "zig",
+      "name": "Zig",
+      "status": "solved",
+      "part1": "18827",
+      "part2": "40752998",
+      "correct": {
+        "part1": true,
+        "part2": true
+      },
+      "runtimeMs": 5.17,
+      "memoryMB": 2.06,
+      "loc": 116,
+      "idiomatic": {
+        "score": 9,
+        "judge": "gpt-6.2-sol",
+        "notes": "The tagged union, payload captures, explicit allocators, and deferred cleanup are idiomatic Zig, and the frontier swap reuses capacity cleanly."
+      },
+      "source": "2026/day05/zig/solution.zig"
+    },
+    {
+      "id": "go",
+      "name": "Go",
+      "status": "solved",
+      "part1": "18827",
+      "part2": "40752998",
+      "correct": {
+        "part1": true,
+        "part2": true
+      },
+      "runtimeMs": 9.95,
+      "memoryMB": 5.89,
+      "loc": 93,
+      "idiomatic": {
+        "score": 8,
+        "judge": "gpt-6.2-sol",
+        "notes": "The small functions, wrapped parse errors, and map-backed set are conventional Go, though several conversion errors inside the button closures are silently discarded."
+      },
+      "source": "2026/day05/go/solution.go"
+    },
+    {
+      "id": "java",
+      "name": "Java",
+      "status": "solved",
+      "part1": "18827",
+      "part2": "40752998",
+      "correct": {
+        "part1": true,
+        "part2": true
+      },
+      "runtimeMs": 63.32,
+      "memoryMB": 56.25,
+      "loc": 83,
+      "idiomatic": {
+        "score": 8,
+        "judge": "gpt-6.2-sol",
+        "notes": "LongUnaryOperator and the compiled Pattern are natural Java choices, though declaring the array index limit as a long forces casts throughout the bounded search."
+      },
+      "source": "2026/day05/java/Solution.java"
+    },
+    {
+      "id": "node",
+      "name": "Node.js",
+      "status": "solved",
+      "part1": "18827",
+      "part2": "40752998",
+      "correct": {
+        "part1": true,
+        "part2": true
+      },
+      "runtimeMs": 35.64,
+      "memoryMB": 52.25,
+      "loc": 48,
+      "idiomatic": {
+        "score": 8,
+        "judge": "gpt-6.2-sol",
+        "notes": "Closures, destructuring, replaceAll, and Set make the solver natural JavaScript, though the input path takes three helpers where readFileSync can accept a URL directly."
+      },
+      "source": "2026/day05/node/solution.js"
+    },
+    {
+      "id": "python",
+      "name": "Python",
+      "status": "solved",
+      "part1": "18827",
+      "part2": "40752998",
+      "correct": {
+        "part1": true,
+        "part2": true
+      },
+      "runtimeMs": 27.16,
+      "memoryMB": 16.31,
+      "loc": 40,
+      "idiomatic": {
+        "score": 8,
+        "judge": "gpt-6.2-sol",
+        "notes": "Pathlib, set comprehensions, and a list-backed stack read naturally in Python, though both solvers depend on buttons parsed at module scope."
+      },
+      "source": "2026/day05/python/solution.py"
+    },
+    {
+      "id": "ruby",
+      "name": "Ruby",
+      "status": "solved",
+      "part1": "18827",
+      "part2": "40752998",
+      "correct": {
+        "part1": true,
+        "part2": true
+      },
+      "runtimeMs": 59.5,
+      "memoryMB": 19.61,
+      "loc": 31,
+      "idiomatic": {
+        "score": 8,
+        "judge": "gpt-6.2-sol",
+        "notes": "The case dispatch, keyword arguments, and Set#add? read naturally in Ruby, though the multiply and divide lambdas fetch and convert their regex captures on every call."
+      },
+      "source": "2026/day05/ruby/solution.rb"
+    },
+    {
+      "id": "php",
+      "name": "PHP",
+      "status": "solved",
+      "part1": "18827",
+      "part2": "40752998",
+      "correct": {
+        "part1": true,
+        "part2": true
+      },
+      "runtimeMs": 54.1,
+      "memoryMB": 27.06,
+      "loc": 60,
+      "idiomatic": {
+        "score": 7,
+        "judge": "gpt-6.2-sol",
+        "notes": "Typed arrow functions and associative arrays fit modern PHP, but the immediately invoked closure in the replacement arm makes a simple parse step harder to follow."
+      },
+      "source": "2026/day05/php/solution.php"
+    },
+    {
+      "id": "perl",
+      "name": "Perl",
+      "status": "solved",
+      "part1": "18827",
+      "part2": "40752998",
+      "correct": {
+        "part1": true,
+        "part2": true
+      },
+      "runtimeMs": 40.56,
+      "memoryMB": 7.44,
+      "loc": 45,
+      "idiomatic": {
+        "score": 8,
+        "judge": "gpt-6.2-sol",
+        "notes": "Regex captures, closures, and hash-based deduplication are idiomatic Perl, though the button operations mix string and numeric returns and depend on coercion in the search."
+      },
+      "source": "2026/day05/perl/solution.pl"
+    },
+    {
+      "id": "bash",
+      "name": "Bash",
+      "status": "solved",
+      "part1": "18827",
+      "part2": "40752998",
+      "correct": {
+        "part1": true,
+        "part2": true
+      },
+      "runtimeMs": 1585.69,
+      "memoryMB": 3.52,
+      "loc": 44,
+      "idiomatic": {
+        "score": 7,
+        "judge": "gpt-6.2-sol",
+        "notes": "Parameter expansion and printf -v keep the work in Bash, but returning each press through a shared global couples the helper to its callers."
+      },
+      "source": "2026/day05/bash/solution.sh"
+    },
+    {
+      "id": "clojure",
+      "name": "Clojure",
+      "status": "solved",
+      "part1": "18827",
+      "part2": "40752998",
+      "correct": {
+        "part1": true,
+        "part2": true
+      },
+      "runtimeMs": 452,
+      "memoryMB": 168.6,
+      "loc": 35,
+      "idiomatic": {
+        "score": 9,
+        "judge": "gpt-6.2-sol",
+        "notes": "The transducer, immutable sets, and loop/recur give the traversal a natural Clojure shape, though the second search rebuilds a set after filtering."
+      },
+      "source": "2026/day05/clojure/solution.clj"
+    },
+    {
+      "id": "lisp",
+      "name": "Common Lisp",
+      "status": "solved",
+      "part1": "18827",
+      "part2": "40752998",
+      "correct": {
+        "part1": true,
+        "part2": true
+      },
+      "runtimeMs": 30.53,
+      "memoryMB": 60.98,
+      "loc": 86,
+      "idiomatic": {
+        "score": 9,
+        "judge": "gpt-6.2-sol",
+        "notes": "Common Lisp's LOOP, WITH-OPEN-FILE, and specialized bit arrays fit the task well, though the replacement helper manages its string stream by hand."
+      },
+      "source": "2026/day05/lisp/solution.lisp"
+    },
+    {
+      "id": "coldfusion",
+      "name": "ColdFusion",
+      "status": "solved",
+      "part1": "18827",
+      "part2": "40752998",
+      "correct": {
+        "part1": true,
+        "part2": true
+      },
+      "runtimeMs": 2704.38,
+      "memoryMB": 1002.09,
+      "loc": 65,
+      "idiomatic": {
+        "score": 8,
+        "judge": "gpt-6.2-sol",
+        "notes": "CFScript array and struct methods fit the traversal, though the solver functions rely on buttons from the template scope."
+      },
+      "source": "2026/day05/coldfusion/solution.cfm"
+    }
+  ],
+  "updatedAt": "2026-12-08T15:32:54Z"
+}

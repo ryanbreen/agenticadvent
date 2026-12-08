@@ -1,0 +1,67 @@
+{
+  "judge": "gpt-6.2-sol",
+  "arm64": {
+    "score": 9,
+    "notes": "The code follows macOS ARM64 calling conventions and uses paired loads, post-indexed addressing, and multiply-add instructions to express the inner loop directly."
+  },
+  "c": {
+    "score": 8,
+    "notes": "The stdio input loop, static helpers, and point compound literal are natural C, though the file-scope mutable state couples parsing and counting."
+  },
+  "cpp": {
+    "score": 8,
+    "notes": "RAII streams, standard containers, and structured bindings fit C++17 well, though the parser leaves file-open failures to be inferred from an empty tree list."
+  },
+  "rust": {
+    "score": 9,
+    "notes": "The Forest methods use borrowed input, range checks, and a natural mix of iterator combinators and explicit loops."
+  },
+  "zig": {
+    "score": 8,
+    "notes": "Arena allocation, error propagation with try, and explicit index casts fit Zig well, though std.debug.print sends the answers to stderr."
+  },
+  "go": {
+    "score": 9,
+    "notes": "The scanner loop, deferred close, explicit error handling, and small grid methods are all straightforward Go."
+  },
+  "java": {
+    "score": 8,
+    "notes": "The NIO file read and primitive arrays suit the task, though main handles parsing, counting, and reporting and the point arrays obscure the coordinate names."
+  },
+  "node": {
+    "score": 9,
+    "notes": "ES module imports, destructuring in for-of loops, and typed-array lookups make the code natural for a small Node script."
+  },
+  "python": {
+    "score": 8,
+    "notes": "The coordinate set comprehension and keyword-only option are idiomatic Python, though the module reads input on import and the counter depends on that global state."
+  },
+  "ruby": {
+    "score": 8,
+    "notes": "Block destructuring, guard clauses, and keyword arguments read naturally in Ruby, though the separate lookup lambda adds indirection to a small script."
+  },
+  "php": {
+    "score": 9,
+    "notes": "Strict types, array destructuring in foreach, and a typed arrow function fit PHP well, though the script assumes file() succeeds."
+  },
+  "perl": {
+    "score": 8,
+    "notes": "Lexical filehandles, list-context chomp, and statement modifiers are idiomatic Perl, though the counting subs rely on file-scoped lexicals for their inputs."
+  },
+  "bash": {
+    "score": 8,
+    "notes": "The read loop, arithmetic expressions, and associative-array lookups are natural Bash, though the nested loops repeat corner checks that a helper could express once."
+  },
+  "clojure": {
+    "score": 8,
+    "notes": "The parsing comprehension, map destructuring, and predicate naming read naturally, though nested reductions make the square test harder to follow."
+  },
+  "lisp": {
+    "score": 9,
+    "notes": "The solution uses standard Common Lisp forms naturally, especially with-open-file, loop destructuring of cons pairs, and format for output."
+  },
+  "coldfusion": {
+    "score": 7,
+    "notes": "The CFScript file handling and array operations are familiar, though countSquares implicitly reads template-scope state and repeatedly translates zero-based coordinates to one-based array indices."
+  }
+}

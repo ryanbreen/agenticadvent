@@ -1,0 +1,67 @@
+{
+  "judge": "gpt-6.2-sol",
+  "arm64": {
+    "score": 9,
+    "notes": "Paired register saves, scaled addressing, and small helpers with documented register interfaces fit macOS AArch64 assembly well."
+  },
+  "c": {
+    "score": 8,
+    "notes": "Fixed-size structs, a simple array queue, and standard C parsing fit the task, though the helpers share mutable file-scope graph state."
+  },
+  "cpp": {
+    "score": 8,
+    "notes": "Standard containers, ranges algorithms, and std::optional make this recognizably modern C++, though the parser discards std::from_chars error codes."
+  },
+  "rust": {
+    "score": 9,
+    "notes": "Borrowed slices, VecDeque, and pattern matching make the traversal natural Rust, though nested tuple indexes obscure the anchor calculations."
+  },
+  "zig": {
+    "score": 7,
+    "notes": "Explicit arena allocation, slices, and error unions fit Zig well, but the center scan reads coordinate slots the layout left uninitialized."
+  },
+  "go": {
+    "score": 8,
+    "notes": "Scanner, explicit error handling, and a slice-backed queue fit Go well, though locating the corners repeats a traversal that layout needs again."
+  },
+  "java": {
+    "score": 7,
+    "notes": "The primitive arrays suit the compact graph traversal, but parallel coordinate arrays and positional anchor fields make the geometry hard to read."
+  },
+  "node": {
+    "score": 8,
+    "notes": "Map, Set, destructuring, and every fit modern JavaScript, though the solver functions depend on module-scope layout state."
+  },
+  "python": {
+    "score": 9,
+    "notes": "The solution uses defaultdict, deque, itertools.product, and comprehensions naturally, with a parser that needlessly converts each edge endpoint twice."
+  },
+  "ruby": {
+    "score": 9,
+    "notes": "A default-block Hash, streaming File.foreach, and Enumerable methods make the solution read naturally, though the queue grows during its own each loop."
+  },
+  "php": {
+    "score": 8,
+    "notes": "Typed functions, associative arrays, and destructuring fit modern PHP, though nested closures and repeated anchor indexes make placement harder to follow."
+  },
+  "perl": {
+    "score": 8,
+    "notes": "Regex captures and nested hashes make the graph parser idiomatic Perl, though the nested map that builds orientation matrices is hard to read."
+  },
+  "bash": {
+    "score": 6,
+    "notes": "Parameter expansion and arithmetic keep the work in Bash, but the helpers communicate through globals and the corner scan overwrites positional parameters."
+  },
+  "clojure": {
+    "score": 8,
+    "notes": "Persistent maps and sets, transducers, and loop/recur express the traversal naturally, though both parts rebuild the layout and the layout computes an unused distance map."
+  },
+  "lisp": {
+    "score": 9,
+    "notes": "Common Lisp's LOOP, multiple values, and exact ratios fit the task well, though the affine solver nests several layers of local bindings."
+  },
+  "coldfusion": {
+    "score": 7,
+    "notes": "CFScript structs, array methods, and list functions fit the task, though unscoped template state couples parsing, traversal, and both solvers."
+  }
+}

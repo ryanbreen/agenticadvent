@@ -1,0 +1,333 @@
+{
+  "year": 2026,
+  "day": 7,
+  "title": "Lava Flows",
+  "stars": 2,
+  "answers": {
+    "part1": "10976,14391",
+    "part2": "14912,13324"
+  },
+  "languages": [
+    {
+      "id": "arm64",
+      "name": "ARM64 Assembly",
+      "status": "solved",
+      "part1": "10976,14391",
+      "part2": "14912,13324",
+      "correct": {
+        "part1": true,
+        "part2": true
+      },
+      "runtimeMs": 7.19,
+      "memoryMB": 4.89,
+      "loc": 338,
+      "idiomatic": {
+        "score": 9,
+        "judge": "gpt-6.2-sol",
+        "notes": "The routines document their register conventions, follow the Darwin calling convention at libc boundaries, and use AArch64 instructions such as conditional selects and widening multiply-adds where they fit."
+      },
+      "source": "2026/day07/arm64/solution.s"
+    },
+    {
+      "id": "c",
+      "name": "C",
+      "status": "solved",
+      "part1": "10976,14391",
+      "part2": "14912,13324",
+      "correct": {
+        "part1": true,
+        "part2": true
+      },
+      "runtimeMs": 9.15,
+      "memoryMB": 8.09,
+      "loc": 128,
+      "idiomatic": {
+        "score": 8,
+        "judge": "gpt-6.2-sol",
+        "notes": "Bounded stdio parsing and contiguous arrays are natural C choices, though file-scope mutable state couples the parser, solver, and reporting code."
+      },
+      "source": "2026/day07/c/solution.c"
+    },
+    {
+      "id": "cpp",
+      "name": "C++",
+      "status": "solved",
+      "part1": "10976,14391",
+      "part2": "14912,13324",
+      "correct": {
+        "part1": true,
+        "part2": true
+      },
+      "runtimeMs": 63.31,
+      "memoryMB": 11.8,
+      "loc": 222,
+      "idiomatic": {
+        "score": 8,
+        "judge": "gpt-6.2-sol",
+        "notes": "RAII streams, value types, and standard containers fit modern C++, though a Boolean tag and fields shared across rule variants make the rule type harder to read."
+      },
+      "source": "2026/day07/cpp/solution.cpp"
+    },
+    {
+      "id": "rust",
+      "name": "Rust",
+      "status": "solved",
+      "part1": "10976,14391",
+      "part2": "14912,13324",
+      "correct": {
+        "part1": true,
+        "part2": true
+      },
+      "runtimeMs": 10.96,
+      "memoryMB": 13.53,
+      "loc": 112,
+      "idiomatic": {
+        "score": 9,
+        "judge": "gpt-6.2-sol",
+        "notes": "Borrowed strings, enum variants, slice patterns, and Option propagation make the parser and rule representation feel natural in Rust."
+      },
+      "source": "2026/day07/rust/src/main.rs"
+    },
+    {
+      "id": "zig",
+      "name": "Zig",
+      "status": "solved",
+      "part1": "10976,14391",
+      "part2": "14912,13324",
+      "correct": {
+        "part1": true,
+        "part2": true
+      },
+      "runtimeMs": 13.17,
+      "memoryMB": 8.02,
+      "loc": 129,
+      "idiomatic": {
+        "score": 8,
+        "judge": "gpt-6.2-sol",
+        "notes": "Explicit allocators, defer, and slice loops fit Zig well, though the newly allocated row needs an errdefer to cover a failed append."
+      },
+      "source": "2026/day07/zig/solution.zig"
+    },
+    {
+      "id": "go",
+      "name": "Go",
+      "status": "solved",
+      "part1": "10976,14391",
+      "part2": "14912,13324",
+      "correct": {
+        "part1": true,
+        "part2": true
+      },
+      "runtimeMs": 18.06,
+      "memoryMB": 5.16,
+      "loc": 166,
+      "idiomatic": {
+        "score": 9,
+        "judge": "gpt-6.2-sol",
+        "notes": "Small value types, conventional receiver methods, and explicit error returns keep the parsing and solver code straightforward Go."
+      },
+      "source": "2026/day07/go/solution.go"
+    },
+    {
+      "id": "java",
+      "name": "Java",
+      "status": "solved",
+      "part1": "10976,14391",
+      "part2": "14912,13324",
+      "correct": {
+        "part1": true,
+        "part2": true
+      },
+      "runtimeMs": 70.5,
+      "memoryMB": 53.55,
+      "loc": 151,
+      "idiomatic": {
+        "score": 8,
+        "judge": "gpt-6.2-sol",
+        "notes": "Records and precompiled patterns suit the Java CLI, though each equation stores its terms in parallel name and coefficient arrays that must stay in sync."
+      },
+      "source": "2026/day07/java/Solution.java"
+    },
+    {
+      "id": "node",
+      "name": "Node.js",
+      "status": "solved",
+      "part1": "10976,14391",
+      "part2": "14912,13324",
+      "correct": {
+        "part1": true,
+        "part2": true
+      },
+      "runtimeMs": 35.53,
+      "memoryMB": 56.83,
+      "loc": 61,
+      "idiomatic": {
+        "score": 8,
+        "judge": "gpt-6.2-sol",
+        "notes": "Destructuring, Map, and typed arrays suit the workload, though solve reads its inputs from module scope."
+      },
+      "source": "2026/day07/node/solution.js"
+    },
+    {
+      "id": "python",
+      "name": "Python",
+      "status": "solved",
+      "part1": "10976,14391",
+      "part2": "14912,13324",
+      "correct": {
+        "part1": true,
+        "part2": true
+      },
+      "runtimeMs": 217.5,
+      "memoryMB": 44.55,
+      "loc": 33,
+      "idiomatic": {
+        "score": 9,
+        "judge": "gpt-6.2-sol",
+        "notes": "Pathlib, comprehensions, and NumPy's least-squares solver make the implementation concise and natural for numerical Python."
+      },
+      "source": "2026/day07/python/solution.py"
+    },
+    {
+      "id": "ruby",
+      "name": "Ruby",
+      "status": "solved",
+      "part1": "10976,14391",
+      "part2": "14912,13324",
+      "correct": {
+        "part1": true,
+        "part2": true
+      },
+      "runtimeMs": 139.19,
+      "memoryMB": 21.97,
+      "loc": 58,
+      "idiomatic": {
+        "score": 9,
+        "judge": "gpt-6.2-sol",
+        "notes": "Regex case branches, Enumerable methods, and native rationals express the parser and sparse solver in familiar Ruby terms."
+      },
+      "source": "2026/day07/ruby/solution.rb"
+    },
+    {
+      "id": "php",
+      "name": "PHP",
+      "status": "solved",
+      "part1": "10976,14391",
+      "part2": "14912,13324",
+      "correct": {
+        "part1": true,
+        "part2": true
+      },
+      "runtimeMs": 60.47,
+      "memoryMB": 26.61,
+      "loc": 72,
+      "idiomatic": {
+        "score": 8,
+        "judge": "gpt-6.2-sol",
+        "notes": "Associative arrays and typed helpers fit PHP well, though the in-place updates through a reference parameter make the solver state harder to follow."
+      },
+      "source": "2026/day07/php/solution.php"
+    },
+    {
+      "id": "perl",
+      "name": "Perl",
+      "status": "solved",
+      "part1": "10976,14391",
+      "part2": "14912,13324",
+      "correct": {
+        "part1": true,
+        "part2": true
+      },
+      "runtimeMs": 32.89,
+      "memoryMB": 7.58,
+      "loc": 87,
+      "idiomatic": {
+        "score": 9,
+        "judge": "gpt-6.2-sol",
+        "notes": "Perl's regex captures, lexical filehandle, and hash and array references make the parser and sparse equation handling compact and familiar."
+      },
+      "source": "2026/day07/perl/solution.pl"
+    },
+    {
+      "id": "bash",
+      "name": "Bash",
+      "status": "solved",
+      "part1": "10976,14391",
+      "part2": "14912,13324",
+      "correct": {
+        "part1": true,
+        "part2": true
+      },
+      "runtimeMs": 512.89,
+      "memoryMB": 8.28,
+      "loc": 88,
+      "idiomatic": {
+        "score": 7,
+        "judge": "gpt-6.2-sol",
+        "notes": "Bash's regex and associative arrays fit the parser, but storing equation fields as space-delimited strings and reading them back makes the solver awkward."
+      },
+      "source": "2026/day07/bash/solution.sh"
+    },
+    {
+      "id": "clojure",
+      "name": "Clojure",
+      "status": "solved",
+      "part1": "10976,14391",
+      "part2": "14912,13324",
+      "correct": {
+        "part1": true,
+        "part2": true
+      },
+      "runtimeMs": 454.43,
+      "memoryMB": 146.34,
+      "loc": 36,
+      "idiomatic": {
+        "score": 9,
+        "judge": "gpt-6.2-sol",
+        "notes": "Persistent maps, destructuring, exact ratios, and reduce express the elimination naturally as a series of immutable transformations."
+      },
+      "source": "2026/day07/clojure/solution.clj"
+    },
+    {
+      "id": "lisp",
+      "name": "Common Lisp",
+      "status": "solved",
+      "part1": "10976,14391",
+      "part2": "14912,13324",
+      "correct": {
+        "part1": true,
+        "part2": true
+      },
+      "runtimeMs": 56.58,
+      "memoryMB": 54.84,
+      "loc": 81,
+      "idiomatic": {
+        "score": 9,
+        "judge": "gpt-6.2-sol",
+        "notes": "Common Lisp's LOOP forms, destructuring, generalized places, and native ratios express the matrix solver directly."
+      },
+      "source": "2026/day07/lisp/solution.lisp"
+    },
+    {
+      "id": "coldfusion",
+      "name": "ColdFusion",
+      "status": "solved",
+      "part1": "10976,14391",
+      "part2": "14912,13324",
+      "correct": {
+        "part1": true,
+        "part2": true
+      },
+      "runtimeMs": 2652.2,
+      "memoryMB": 978.64,
+      "loc": 63,
+      "idiomatic": {
+        "score": 7,
+        "judge": "gpt-6.2-sol",
+        "notes": "CFScript's struct methods and list helpers fit the task, though the solver functions rely on unscoped template-level state."
+      },
+      "source": "2026/day07/coldfusion/solution.cfm"
+    }
+  ],
+  "updatedAt": "2026-12-08T15:48:31Z"
+}

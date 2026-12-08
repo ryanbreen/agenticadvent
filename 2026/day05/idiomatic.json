@@ -1,0 +1,67 @@
+{
+  "judge": "gpt-6.2-sol",
+  "arm64": {
+    "score": 8,
+    "notes": "The documented register conventions, paired loads and stores, and branch table read like idiomatic AArch64, though the fixed state buffer has no bounds check."
+  },
+  "c": {
+    "score": 7,
+    "notes": "The enum, switch, and qsort comparator are conventional C, though the unchecked malloc and comma-expression loop body make the code less robust and readable."
+  },
+  "cpp": {
+    "score": 7,
+    "notes": "Scoped enums, RAII streams, and standard containers fit C++17, but the digit replacement loop constructs a temporary string just to compare each character."
+  },
+  "rust": {
+    "score": 9,
+    "notes": "The Button enum, FromStr implementation, and use of Option with checked arithmetic give parsing and execution a natural Rust structure."
+  },
+  "zig": {
+    "score": 9,
+    "notes": "The tagged union, payload captures, explicit allocators, and deferred cleanup are idiomatic Zig, and the frontier swap reuses capacity cleanly."
+  },
+  "go": {
+    "score": 8,
+    "notes": "The small functions, wrapped parse errors, and map-backed set are conventional Go, though several conversion errors inside the button closures are silently discarded."
+  },
+  "java": {
+    "score": 8,
+    "notes": "LongUnaryOperator and the compiled Pattern are natural Java choices, though declaring the array index limit as a long forces casts throughout the bounded search."
+  },
+  "node": {
+    "score": 8,
+    "notes": "Closures, destructuring, replaceAll, and Set make the solver natural JavaScript, though the input path takes three helpers where readFileSync can accept a URL directly."
+  },
+  "python": {
+    "score": 8,
+    "notes": "Pathlib, set comprehensions, and a list-backed stack read naturally in Python, though both solvers depend on buttons parsed at module scope."
+  },
+  "ruby": {
+    "score": 8,
+    "notes": "The case dispatch, keyword arguments, and Set#add? read naturally in Ruby, though the multiply and divide lambdas fetch and convert their regex captures on every call."
+  },
+  "php": {
+    "score": 7,
+    "notes": "Typed arrow functions and associative arrays fit modern PHP, but the immediately invoked closure in the replacement arm makes a simple parse step harder to follow."
+  },
+  "perl": {
+    "score": 8,
+    "notes": "Regex captures, closures, and hash-based deduplication are idiomatic Perl, though the button operations mix string and numeric returns and depend on coercion in the search."
+  },
+  "bash": {
+    "score": 7,
+    "notes": "Parameter expansion and printf -v keep the work in Bash, but returning each press through a shared global couples the helper to its callers."
+  },
+  "clojure": {
+    "score": 9,
+    "notes": "The transducer, immutable sets, and loop/recur give the traversal a natural Clojure shape, though the second search rebuilds a set after filtering."
+  },
+  "lisp": {
+    "score": 9,
+    "notes": "Common Lisp's LOOP, WITH-OPEN-FILE, and specialized bit arrays fit the task well, though the replacement helper manages its string stream by hand."
+  },
+  "coldfusion": {
+    "score": 8,
+    "notes": "CFScript array and struct methods fit the traversal, though the solver functions rely on buttons from the template scope."
+  }
+}

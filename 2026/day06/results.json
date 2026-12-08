@@ -1,0 +1,333 @@
+{
+  "year": 2026,
+  "day": 6,
+  "title": "Obscured Airfield",
+  "stars": 2,
+  "answers": {
+    "part1": "1024",
+    "part2": "34,52"
+  },
+  "languages": [
+    {
+      "id": "arm64",
+      "name": "ARM64 Assembly",
+      "status": "solved",
+      "part1": "1024",
+      "part2": "34,52",
+      "correct": {
+        "part1": true,
+        "part2": true
+      },
+      "runtimeMs": 8.85,
+      "memoryMB": 2.42,
+      "loc": 278,
+      "idiomatic": {
+        "score": 9,
+        "judge": "gpt-6.2-sol",
+        "notes": "Paired register saves, scaled addressing, and small helpers with documented register interfaces fit macOS AArch64 assembly well."
+      },
+      "source": "2026/day06/arm64/solution.s"
+    },
+    {
+      "id": "c",
+      "name": "C",
+      "status": "solved",
+      "part1": "1024",
+      "part2": "34,52",
+      "correct": {
+        "part1": true,
+        "part2": true
+      },
+      "runtimeMs": 6.04,
+      "memoryMB": 1.91,
+      "loc": 144,
+      "idiomatic": {
+        "score": 8,
+        "judge": "gpt-6.2-sol",
+        "notes": "Fixed-size structs, a simple array queue, and standard C parsing fit the task, though the helpers share mutable file-scope graph state."
+      },
+      "source": "2026/day06/c/solution.c"
+    },
+    {
+      "id": "cpp",
+      "name": "C++",
+      "status": "solved",
+      "part1": "1024",
+      "part2": "34,52",
+      "correct": {
+        "part1": true,
+        "part2": true
+      },
+      "runtimeMs": 6.5,
+      "memoryMB": 2.03,
+      "loc": 127,
+      "idiomatic": {
+        "score": 8,
+        "judge": "gpt-6.2-sol",
+        "notes": "Standard containers, ranges algorithms, and std::optional make this recognizably modern C++, though the parser discards std::from_chars error codes."
+      },
+      "source": "2026/day06/cpp/solution.cpp"
+    },
+    {
+      "id": "rust",
+      "name": "Rust",
+      "status": "solved",
+      "part1": "1024",
+      "part2": "34,52",
+      "correct": {
+        "part1": true,
+        "part2": true
+      },
+      "runtimeMs": 9.3,
+      "memoryMB": 2.42,
+      "loc": 96,
+      "idiomatic": {
+        "score": 9,
+        "judge": "gpt-6.2-sol",
+        "notes": "Borrowed slices, VecDeque, and pattern matching make the traversal natural Rust, though nested tuple indexes obscure the anchor calculations."
+      },
+      "source": "2026/day06/rust/src/main.rs"
+    },
+    {
+      "id": "zig",
+      "name": "Zig",
+      "status": "solved",
+      "part1": "1024",
+      "part2": "34,52",
+      "correct": {
+        "part1": true,
+        "part2": true
+      },
+      "runtimeMs": 6.37,
+      "memoryMB": 2.45,
+      "loc": 130,
+      "idiomatic": {
+        "score": 7,
+        "judge": "gpt-6.2-sol",
+        "notes": "Explicit arena allocation, slices, and error unions fit Zig well, but the center scan reads coordinate slots the layout left uninitialized."
+      },
+      "source": "2026/day06/zig/solution.zig"
+    },
+    {
+      "id": "go",
+      "name": "Go",
+      "status": "solved",
+      "part1": "1024",
+      "part2": "34,52",
+      "correct": {
+        "part1": true,
+        "part2": true
+      },
+      "runtimeMs": 7.9,
+      "memoryMB": 5.33,
+      "loc": 149,
+      "idiomatic": {
+        "score": 8,
+        "judge": "gpt-6.2-sol",
+        "notes": "Scanner, explicit error handling, and a slice-backed queue fit Go well, though locating the corners repeats a traversal that layout needs again."
+      },
+      "source": "2026/day06/go/solution.go"
+    },
+    {
+      "id": "java",
+      "name": "Java",
+      "status": "solved",
+      "part1": "1024",
+      "part2": "34,52",
+      "correct": {
+        "part1": true,
+        "part2": true
+      },
+      "runtimeMs": 52.64,
+      "memoryMB": 50.44,
+      "loc": 115,
+      "idiomatic": {
+        "score": 7,
+        "judge": "gpt-6.2-sol",
+        "notes": "The primitive arrays suit the compact graph traversal, but parallel coordinate arrays and positional anchor fields make the geometry hard to read."
+      },
+      "source": "2026/day06/java/Solution.java"
+    },
+    {
+      "id": "node",
+      "name": "Node.js",
+      "status": "solved",
+      "part1": "1024",
+      "part2": "34,52",
+      "correct": {
+        "part1": true,
+        "part2": true
+      },
+      "runtimeMs": 28.94,
+      "memoryMB": 49.12,
+      "loc": 89,
+      "idiomatic": {
+        "score": 8,
+        "judge": "gpt-6.2-sol",
+        "notes": "Map, Set, destructuring, and every fit modern JavaScript, though the solver functions depend on module-scope layout state."
+      },
+      "source": "2026/day06/node/solution.js"
+    },
+    {
+      "id": "python",
+      "name": "Python",
+      "status": "solved",
+      "part1": "1024",
+      "part2": "34,52",
+      "correct": {
+        "part1": true,
+        "part2": true
+      },
+      "runtimeMs": 25.76,
+      "memoryMB": 15.91,
+      "loc": 64,
+      "idiomatic": {
+        "score": 9,
+        "judge": "gpt-6.2-sol",
+        "notes": "The solution uses defaultdict, deque, itertools.product, and comprehensions naturally, with a parser that needlessly converts each edge endpoint twice."
+      },
+      "source": "2026/day06/python/solution.py"
+    },
+    {
+      "id": "ruby",
+      "name": "Ruby",
+      "status": "solved",
+      "part1": "1024",
+      "part2": "34,52",
+      "correct": {
+        "part1": true,
+        "part2": true
+      },
+      "runtimeMs": 52.8,
+      "memoryMB": 18.91,
+      "loc": 66,
+      "idiomatic": {
+        "score": 9,
+        "judge": "gpt-6.2-sol",
+        "notes": "A default-block Hash, streaming File.foreach, and Enumerable methods make the solution read naturally, though the queue grows during its own each loop."
+      },
+      "source": "2026/day06/ruby/solution.rb"
+    },
+    {
+      "id": "php",
+      "name": "PHP",
+      "status": "solved",
+      "part1": "1024",
+      "part2": "34,52",
+      "correct": {
+        "part1": true,
+        "part2": true
+      },
+      "runtimeMs": 50.95,
+      "memoryMB": 27.69,
+      "loc": 86,
+      "idiomatic": {
+        "score": 8,
+        "judge": "gpt-6.2-sol",
+        "notes": "Typed functions, associative arrays, and destructuring fit modern PHP, though nested closures and repeated anchor indexes make placement harder to follow."
+      },
+      "source": "2026/day06/php/solution.php"
+    },
+    {
+      "id": "perl",
+      "name": "Perl",
+      "status": "solved",
+      "part1": "1024",
+      "part2": "34,52",
+      "correct": {
+        "part1": true,
+        "part2": true
+      },
+      "runtimeMs": 11.79,
+      "memoryMB": 6.88,
+      "loc": 60,
+      "idiomatic": {
+        "score": 8,
+        "judge": "gpt-6.2-sol",
+        "notes": "Regex captures and nested hashes make the graph parser idiomatic Perl, though the nested map that builds orientation matrices is hard to read."
+      },
+      "source": "2026/day06/perl/solution.pl"
+    },
+    {
+      "id": "bash",
+      "name": "Bash",
+      "status": "solved",
+      "part1": "1024",
+      "part2": "34,52",
+      "correct": {
+        "part1": true,
+        "part2": true
+      },
+      "runtimeMs": 103.5,
+      "memoryMB": 7.81,
+      "loc": 88,
+      "idiomatic": {
+        "score": 6,
+        "judge": "gpt-6.2-sol",
+        "notes": "Parameter expansion and arithmetic keep the work in Bash, but the helpers communicate through globals and the corner scan overwrites positional parameters."
+      },
+      "source": "2026/day06/bash/solution.sh"
+    },
+    {
+      "id": "clojure",
+      "name": "Clojure",
+      "status": "solved",
+      "part1": "1024",
+      "part2": "34,52",
+      "correct": {
+        "part1": true,
+        "part2": true
+      },
+      "runtimeMs": 911,
+      "memoryMB": 194.6,
+      "loc": 73,
+      "idiomatic": {
+        "score": 8,
+        "judge": "gpt-6.2-sol",
+        "notes": "Persistent maps and sets, transducers, and loop/recur express the traversal naturally, though both parts rebuild the layout and the layout computes an unused distance map."
+      },
+      "source": "2026/day06/clojure/solution.clj"
+    },
+    {
+      "id": "lisp",
+      "name": "Common Lisp",
+      "status": "solved",
+      "part1": "1024",
+      "part2": "34,52",
+      "correct": {
+        "part1": true,
+        "part2": true
+      },
+      "runtimeMs": 50.0,
+      "memoryMB": 48.73,
+      "loc": 94,
+      "idiomatic": {
+        "score": 9,
+        "judge": "gpt-6.2-sol",
+        "notes": "Common Lisp's LOOP, multiple values, and exact ratios fit the task well, though the affine solver nests several layers of local bindings."
+      },
+      "source": "2026/day06/lisp/solution.lisp"
+    },
+    {
+      "id": "coldfusion",
+      "name": "ColdFusion",
+      "status": "solved",
+      "part1": "1024",
+      "part2": "34,52",
+      "correct": {
+        "part1": true,
+        "part2": true
+      },
+      "runtimeMs": 3151.54,
+      "memoryMB": 998.81,
+      "loc": 94,
+      "idiomatic": {
+        "score": 7,
+        "judge": "gpt-6.2-sol",
+        "notes": "CFScript structs, array methods, and list functions fit the task, though unscoped template state couples parsing, traversal, and both solvers."
+      },
+      "source": "2026/day06/coldfusion/solution.cfm"
+    }
+  ],
+  "updatedAt": "2026-12-08T15:33:26Z"
+}

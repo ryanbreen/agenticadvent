@@ -1,0 +1,67 @@
+{
+  "judge": "gpt-6.2-sol",
+  "arm64": {
+    "score": 9,
+    "notes": "The routines document their register conventions, follow the Darwin calling convention at libc boundaries, and use AArch64 instructions such as conditional selects and widening multiply-adds where they fit."
+  },
+  "c": {
+    "score": 8,
+    "notes": "Bounded stdio parsing and contiguous arrays are natural C choices, though file-scope mutable state couples the parser, solver, and reporting code."
+  },
+  "cpp": {
+    "score": 8,
+    "notes": "RAII streams, value types, and standard containers fit modern C++, though a Boolean tag and fields shared across rule variants make the rule type harder to read."
+  },
+  "rust": {
+    "score": 9,
+    "notes": "Borrowed strings, enum variants, slice patterns, and Option propagation make the parser and rule representation feel natural in Rust."
+  },
+  "zig": {
+    "score": 8,
+    "notes": "Explicit allocators, defer, and slice loops fit Zig well, though the newly allocated row needs an errdefer to cover a failed append."
+  },
+  "go": {
+    "score": 9,
+    "notes": "Small value types, conventional receiver methods, and explicit error returns keep the parsing and solver code straightforward Go."
+  },
+  "java": {
+    "score": 8,
+    "notes": "Records and precompiled patterns suit the Java CLI, though each equation stores its terms in parallel name and coefficient arrays that must stay in sync."
+  },
+  "node": {
+    "score": 8,
+    "notes": "Destructuring, Map, and typed arrays suit the workload, though solve reads its inputs from module scope."
+  },
+  "python": {
+    "score": 9,
+    "notes": "Pathlib, comprehensions, and NumPy's least-squares solver make the implementation concise and natural for numerical Python."
+  },
+  "ruby": {
+    "score": 9,
+    "notes": "Regex case branches, Enumerable methods, and native rationals express the parser and sparse solver in familiar Ruby terms."
+  },
+  "php": {
+    "score": 8,
+    "notes": "Associative arrays and typed helpers fit PHP well, though the in-place updates through a reference parameter make the solver state harder to follow."
+  },
+  "perl": {
+    "score": 9,
+    "notes": "Perl's regex captures, lexical filehandle, and hash and array references make the parser and sparse equation handling compact and familiar."
+  },
+  "bash": {
+    "score": 7,
+    "notes": "Bash's regex and associative arrays fit the parser, but storing equation fields as space-delimited strings and reading them back makes the solver awkward."
+  },
+  "clojure": {
+    "score": 9,
+    "notes": "Persistent maps, destructuring, exact ratios, and reduce express the elimination naturally as a series of immutable transformations."
+  },
+  "lisp": {
+    "score": 9,
+    "notes": "Common Lisp's LOOP forms, destructuring, generalized places, and native ratios express the matrix solver directly."
+  },
+  "coldfusion": {
+    "score": 7,
+    "notes": "CFScript's struct methods and list helpers fit the task, though the solver functions rely on unscoped template-level state."
+  }
+}

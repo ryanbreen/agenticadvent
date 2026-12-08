@@ -1,0 +1,333 @@
+{
+  "year": 2026,
+  "day": 8,
+  "title": "Word Pass",
+  "stars": 2,
+  "answers": {
+    "part1": "nqjbhnscjqmhnqjb",
+    "part2": "scjjqnhmqsjbhmqs"
+  },
+  "languages": [
+    {
+      "id": "arm64",
+      "name": "ARM64 Assembly",
+      "status": "solved",
+      "part1": "nqjbhnscjqmhnqjb",
+      "part2": "scjjqnhmqsjbhmqs",
+      "correct": {
+        "part1": true,
+        "part2": true
+      },
+      "runtimeMs": 10.73,
+      "memoryMB": 1.83,
+      "loc": 173,
+      "idiomatic": {
+        "score": 8,
+        "judge": "gpt-6.2-sol",
+        "notes": "The routines follow Darwin calling conventions and document their register contracts, with a fixed password buffer that can silently truncate output."
+      },
+      "source": "2026/day08/arm64/solution.s"
+    },
+    {
+      "id": "c",
+      "name": "C",
+      "status": "solved",
+      "part1": "nqjbhnscjqmhnqjb",
+      "part2": "scjjqnhmqsjbhmqs",
+      "correct": {
+        "part1": true,
+        "part2": true
+      },
+      "runtimeMs": 11.04,
+      "memoryMB": 1.81,
+      "loc": 52,
+      "idiomatic": {
+        "score": 8,
+        "judge": "gpt-6.2-sol",
+        "notes": "Static helpers, width-limited scanning, and explicit cleanup are idiomatic C, with the password buffer unnecessarily tied to the seed limit."
+      },
+      "source": "2026/day08/c/solution.c"
+    },
+    {
+      "id": "cpp",
+      "name": "C++",
+      "status": "solved",
+      "part1": "nqjbhnscjqmhnqjb",
+      "part2": "scjjqnhmqsjbhmqs",
+      "correct": {
+        "part1": true,
+        "part2": true
+      },
+      "runtimeMs": 11.7,
+      "memoryMB": 1.8,
+      "loc": 49,
+      "idiomatic": {
+        "score": 8,
+        "judge": "gpt-6.2-sol",
+        "notes": "RAII streams and a reserved string fit modern C++, with unchecked stream extraction the main rough edge."
+      },
+      "source": "2026/day08/cpp/solution.cpp"
+    },
+    {
+      "id": "rust",
+      "name": "Rust",
+      "status": "solved",
+      "part1": "nqjbhnscjqmhnqjb",
+      "part2": "scjjqnhmqsjbhmqs",
+      "correct": {
+        "part1": true,
+        "part2": true
+      },
+      "runtimeMs": 12.62,
+      "memoryMB": 2.0,
+      "loc": 61,
+      "idiomatic": {
+        "score": 8,
+        "judge": "gpt-6.2-sol",
+        "notes": "Borrowed byte slices, pattern matching, and iterator collection are idiomatic Rust, with parsing that loses the distinction between invalid numbers and missing fields."
+      },
+      "source": "2026/day08/rust/src/main.rs"
+    },
+    {
+      "id": "zig",
+      "name": "Zig",
+      "status": "solved",
+      "part1": "nqjbhnscjqmhnqjb",
+      "part2": "scjjqnhmqsjbhmqs",
+      "correct": {
+        "part1": true,
+        "part2": true
+      },
+      "runtimeMs": 11.86,
+      "memoryMB": 1.98,
+      "loc": 55,
+      "idiomatic": {
+        "score": 9,
+        "judge": "gpt-6.2-sol",
+        "notes": "Borrowed slices, explicit allocation and cleanup, and error propagation through a buffered writer are idiomatic Zig."
+      },
+      "source": "2026/day08/zig/solution.zig"
+    },
+    {
+      "id": "go",
+      "name": "Go",
+      "status": "solved",
+      "part1": "nqjbhnscjqmhnqjb",
+      "part2": "scjjqnhmqsjbhmqs",
+      "correct": {
+        "part1": true,
+        "part2": true
+      },
+      "runtimeMs": 18.56,
+      "memoryMB": 4.56,
+      "loc": 77,
+      "idiomatic": {
+        "score": 8,
+        "judge": "gpt-6.2-sol",
+        "notes": "The scanner, explicit error returns, and preallocated byte slice read naturally in Go, with the large offset making the use of int architecture-dependent."
+      },
+      "source": "2026/day08/go/solution.go"
+    },
+    {
+      "id": "java",
+      "name": "Java",
+      "status": "solved",
+      "part1": "nqjbhnscjqmhnqjb",
+      "part2": "scjjqnhmqsjbhmqs",
+      "correct": {
+        "part1": true,
+        "part2": true
+      },
+      "runtimeMs": 71.49,
+      "memoryMB": 44.64,
+      "loc": 40,
+      "idiomatic": {
+        "score": 9,
+        "judge": "gpt-6.2-sol",
+        "notes": "Private static helpers, NIO file reading, and a pre-sized StringBuilder make this a natural Java command-line solution."
+      },
+      "source": "2026/day08/java/Solution.java"
+    },
+    {
+      "id": "node",
+      "name": "Node.js",
+      "status": "solved",
+      "part1": "nqjbhnscjqmhnqjb",
+      "part2": "scjjqnhmqsjbhmqs",
+      "correct": {
+        "part1": true,
+        "part2": true
+      },
+      "runtimeMs": 51.52,
+      "memoryMB": 41.58,
+      "loc": 33,
+      "idiomatic": {
+        "score": 8,
+        "judge": "gpt-6.2-sol",
+        "notes": "The ES module uses familiar Node APIs, with avoidable indirection in the file path setup and the wrappers around each password call."
+      },
+      "source": "2026/day08/node/solution.js"
+    },
+    {
+      "id": "python",
+      "name": "Python",
+      "status": "solved",
+      "part1": "nqjbhnscjqmhnqjb",
+      "part2": "scjjqnhmqsjbhmqs",
+      "correct": {
+        "part1": true,
+        "part2": true
+      },
+      "runtimeMs": 47.1,
+      "memoryMB": 14.39,
+      "loc": 18,
+      "idiomatic": {
+        "score": 9,
+        "judge": "gpt-6.2-sol",
+        "notes": "Path objects, exact integer arithmetic with isqrt, and a generator passed to join make the script compact and idiomatic."
+      },
+      "source": "2026/day08/python/solution.py"
+    },
+    {
+      "id": "ruby",
+      "name": "Ruby",
+      "status": "solved",
+      "part1": "nqjbhnscjqmhnqjb",
+      "part2": "scjjqnhmqsjbhmqs",
+      "correct": {
+        "part1": true,
+        "part2": true
+      },
+      "runtimeMs": 59.67,
+      "memoryMB": 18.06,
+      "loc": 22,
+      "idiomatic": {
+        "score": 9,
+        "judge": "gpt-6.2-sol",
+        "notes": "Regex capture indexing, the built-in integer square root, modifier loops, and block-based string assembly make the solution read naturally in Ruby."
+      },
+      "source": "2026/day08/ruby/solution.rb"
+    },
+    {
+      "id": "php",
+      "name": "PHP",
+      "status": "solved",
+      "part1": "nqjbhnscjqmhnqjb",
+      "part2": "scjjqnhmqsjbhmqs",
+      "correct": {
+        "part1": true,
+        "part2": true
+      },
+      "runtimeMs": 89.32,
+      "memoryMB": 26.5,
+      "loc": 38,
+      "idiomatic": {
+        "score": 8,
+        "judge": "gpt-6.2-sol",
+        "notes": "Strict types, array destructuring, and native string operations fit PHP well, with file-read failures left to surface through the parser call."
+      },
+      "source": "2026/day08/php/solution.php"
+    },
+    {
+      "id": "perl",
+      "name": "Perl",
+      "status": "solved",
+      "part1": "nqjbhnscjqmhnqjb",
+      "part2": "scjjqnhmqsjbhmqs",
+      "correct": {
+        "part1": true,
+        "part2": true
+      },
+      "runtimeMs": 19.99,
+      "memoryMB": 4.88,
+      "loc": 29,
+      "idiomatic": {
+        "score": 9,
+        "judge": "gpt-6.2-sol",
+        "notes": "Lexical filehandles, a hash slice, modifier loops, and join with map make the script recognizably idiomatic Perl."
+      },
+      "source": "2026/day08/perl/solution.pl"
+    },
+    {
+      "id": "bash",
+      "name": "Bash",
+      "status": "solved",
+      "part1": "nqjbhnscjqmhnqjb",
+      "part2": "scjjqnhmqsjbhmqs",
+      "correct": {
+        "part1": true,
+        "part2": true
+      },
+      "runtimeMs": 70.54,
+      "memoryMB": 2.56,
+      "loc": 48,
+      "idiomatic": {
+        "score": 7,
+        "judge": "gpt-6.2-sol",
+        "notes": "Arithmetic contexts and substring expansion are natural Bash, with a shared REPLY variable that makes the nested helpers harder to follow."
+      },
+      "source": "2026/day08/bash/solution.sh"
+    },
+    {
+      "id": "clojure",
+      "name": "Clojure",
+      "status": "solved",
+      "part1": "nqjbhnscjqmhnqjb",
+      "part2": "scjjqnhmqsjbhmqs",
+      "correct": {
+        "part1": true,
+        "part2": true
+      },
+      "runtimeMs": 780,
+      "memoryMB": 134,
+      "loc": 38,
+      "idiomatic": {
+        "score": 9,
+        "judge": "gpt-6.2-sol",
+        "notes": "Map destructuring, loop and recur, and a sequence comprehension make the solution read naturally in Clojure."
+      },
+      "source": "2026/day08/clojure/solution.clj"
+    },
+    {
+      "id": "lisp",
+      "name": "Common Lisp",
+      "status": "solved",
+      "part1": "nqjbhnscjqmhnqjb",
+      "part2": "scjjqnhmqsjbhmqs",
+      "correct": {
+        "part1": true,
+        "part2": true
+      },
+      "runtimeMs": 38.44,
+      "memoryMB": 43.62,
+      "loc": 37,
+      "idiomatic": {
+        "score": 9,
+        "judge": "gpt-6.2-sol",
+        "notes": "Multiple values, with-open-file, and a result-returning dotimes loop make effective use of Common Lisp idioms."
+      },
+      "source": "2026/day08/lisp/solution.lisp"
+    },
+    {
+      "id": "coldfusion",
+      "name": "ColdFusion",
+      "status": "solved",
+      "part1": "nqjbhnscjqmhnqjb",
+      "part2": "scjjqnhmqsjbhmqs",
+      "correct": {
+        "part1": true,
+        "part2": true
+      },
+      "runtimeMs": 4393,
+      "memoryMB": 995,
+      "loc": 35,
+      "idiomatic": {
+        "score": 7,
+        "judge": "gpt-6.2-sol",
+        "notes": "The CFML built-ins suit the input parsing and substring lookups, with template-scoped state and a Java StringBuilder making the solver less native to CFML."
+      },
+      "source": "2026/day08/coldfusion/solution.cfm"
+    }
+  ],
+  "updatedAt": "2026-12-08T15:36:01Z"
+}

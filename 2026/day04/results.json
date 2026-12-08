@@ -1,0 +1,333 @@
+{
+  "year": 2026,
+  "day": 4,
+  "title": "Perilous Pier",
+  "stars": 2,
+  "answers": {
+    "part1": "7936",
+    "part2": "1532"
+  },
+  "languages": [
+    {
+      "id": "arm64",
+      "name": "ARM64 Assembly",
+      "status": "solved",
+      "part1": "7936",
+      "part2": "1532",
+      "correct": {
+        "part1": true,
+        "part2": true
+      },
+      "runtimeMs": 13.13,
+      "memoryMB": 1.92,
+      "loc": 127,
+      "idiomatic": {
+        "score": 8,
+        "judge": "gpt-6.2-sol",
+        "notes": "The documented register roles, paired saves and restores, and leaf routine suit Apple ARM64, though a single fixed-size read makes input handling brittle."
+      },
+      "source": "2026/day04/arm64/solution.s"
+    },
+    {
+      "id": "c",
+      "name": "C",
+      "status": "solved",
+      "part1": "7936",
+      "part2": "1532",
+      "correct": {
+        "part1": true,
+        "part2": true
+      },
+      "runtimeMs": 11.85,
+      "memoryMB": 1.89,
+      "loc": 60,
+      "idiomatic": {
+        "score": 7,
+        "judge": "gpt-6.2-sol",
+        "notes": "The size-aware loops and standard library calls are conventional C, but the fixed-size fgets buffer can split a barcode across reads."
+      },
+      "source": "2026/day04/c/solution.c"
+    },
+    {
+      "id": "cpp",
+      "name": "C++",
+      "status": "solved",
+      "part1": "7936",
+      "part2": "1532",
+      "correct": {
+        "part1": true,
+        "part2": true
+      },
+      "runtimeMs": 16.48,
+      "memoryMB": 2.17,
+      "loc": 39,
+      "idiomatic": {
+        "score": 9,
+        "judge": "gpt-6.2-sol",
+        "notes": "The solution uses RAII streams, string_view for borrowed input, and a reusable vector for scratch space in straightforward modern C++."
+      },
+      "source": "2026/day04/cpp/solution.cpp"
+    },
+    {
+      "id": "rust",
+      "name": "Rust",
+      "status": "solved",
+      "part1": "7936",
+      "part2": "1532",
+      "correct": {
+        "part1": true,
+        "part2": true
+      },
+      "runtimeMs": 15.63,
+      "memoryMB": 2.39,
+      "loc": 34,
+      "idiomatic": {
+        "score": 8,
+        "judge": "gpt-6.2-sol",
+        "notes": "Borrowed byte slices and short-circuiting iterators read naturally in Rust, though the successful search is guaranteed and the unwrap_or fallback obscures that invariant."
+      },
+      "source": "2026/day04/rust/src/main.rs"
+    },
+    {
+      "id": "zig",
+      "name": "Zig",
+      "status": "solved",
+      "part1": "7936",
+      "part2": "1532",
+      "correct": {
+        "part1": true,
+        "part2": true
+      },
+      "runtimeMs": 12.8,
+      "memoryMB": 2.11,
+      "loc": 55,
+      "idiomatic": {
+        "score": 9,
+        "judge": "gpt-6.2-sol",
+        "notes": "Explicit scratch slices, try and defer for allocation, and standard library tokenization make this a natural Zig implementation."
+      },
+      "source": "2026/day04/zig/solution.zig"
+    },
+    {
+      "id": "go",
+      "name": "Go",
+      "status": "solved",
+      "part1": "7936",
+      "part2": "1532",
+      "correct": {
+        "part1": true,
+        "part2": true
+      },
+      "runtimeMs": 12.96,
+      "memoryMB": 4.98,
+      "loc": 62,
+      "idiomatic": {
+        "score": 9,
+        "judge": "gpt-6.2-sol",
+        "notes": "Scanner error propagation, deferred file closing, and a reused byte slice make the implementation straightforward Go."
+      },
+      "source": "2026/day04/go/solution.go"
+    },
+    {
+      "id": "java",
+      "name": "Java",
+      "status": "solved",
+      "part1": "7936",
+      "part2": "1532",
+      "correct": {
+        "part1": true,
+        "part2": true
+      },
+      "runtimeMs": 92.09,
+      "memoryMB": 49.09,
+      "loc": 50,
+      "idiomatic": {
+        "score": 8,
+        "judge": "gpt-6.2-sol",
+        "notes": "The NIO input and StringBuilder are conventional Java, but the repeated getBytes calls leave the barcode encoding implicit."
+      },
+      "source": "2026/day04/java/Solution.java"
+    },
+    {
+      "id": "node",
+      "name": "Node.js",
+      "status": "solved",
+      "part1": "7936",
+      "part2": "1532",
+      "correct": {
+        "part1": true,
+        "part2": true
+      },
+      "runtimeMs": 56.95,
+      "memoryMB": 48.83,
+      "loc": 30,
+      "idiomatic": {
+        "score": 8,
+        "judge": "gpt-6.2-sol",
+        "notes": "ES modules, array methods, and a typed scratch buffer fit Node.js well, though the numeric wildcard literal makes the inner loop less readable."
+      },
+      "source": "2026/day04/node/solution.js"
+    },
+    {
+      "id": "python",
+      "name": "Python",
+      "status": "solved",
+      "part1": "7936",
+      "part2": "1532",
+      "correct": {
+        "part1": true,
+        "part2": true
+      },
+      "runtimeMs": 42.39,
+      "memoryMB": 14.73,
+      "loc": 15,
+      "idiomatic": {
+        "score": 10,
+        "judge": "gpt-6.2-sol",
+        "notes": "The strided slices, set subtraction, and short-circuiting all express the period test directly and concisely in Python."
+      },
+      "source": "2026/day04/python/solution.py"
+    },
+    {
+      "id": "ruby",
+      "name": "Ruby",
+      "status": "solved",
+      "part1": "7936",
+      "part2": "1532",
+      "correct": {
+        "part1": true,
+        "part2": true
+      },
+      "runtimeMs": 166.49,
+      "memoryMB": 29.38,
+      "loc": 15,
+      "idiomatic": {
+        "score": 9,
+        "judge": "gpt-6.2-sol",
+        "notes": "The find and all? blocks, lazy slot assignment with ||=, and Enumerable sum make the solution read naturally in Ruby."
+      },
+      "source": "2026/day04/ruby/solution.rb"
+    },
+    {
+      "id": "php",
+      "name": "PHP",
+      "status": "solved",
+      "part1": "7936",
+      "part2": "1532",
+      "correct": {
+        "part1": true,
+        "part2": true
+      },
+      "runtimeMs": 102.44,
+      "memoryMB": 26.44,
+      "loc": 29,
+      "idiomatic": {
+        "score": 8,
+        "judge": "gpt-6.2-sol",
+        "notes": "Strict types, native array helpers, and continue 2 fit a small PHP script, but file read failures are left to surface through array_map."
+      },
+      "source": "2026/day04/php/solution.php"
+    },
+    {
+      "id": "perl",
+      "name": "Perl",
+      "status": "solved",
+      "part1": "7936",
+      "part2": "1532",
+      "correct": {
+        "part1": true,
+        "part2": true
+      },
+      "runtimeMs": 139.91,
+      "memoryMB": 5.47,
+      "loc": 28,
+      "idiomatic": {
+        "score": 9,
+        "judge": "gpt-6.2-sol",
+        "notes": "Lexical filehandles, strict and warnings, and a labeled next for rejecting a candidate are all natural Perl."
+      },
+      "source": "2026/day04/perl/solution.pl"
+    },
+    {
+      "id": "bash",
+      "name": "Bash",
+      "status": "solved",
+      "part1": "7936",
+      "part2": "1532",
+      "correct": {
+        "part1": true,
+        "part2": true
+      },
+      "runtimeMs": 5492,
+      "memoryMB": 9.17,
+      "loc": 40,
+      "idiomatic": {
+        "score": 8,
+        "judge": "gpt-6.2-sol",
+        "notes": "The IFS= read -r loop and arithmetic over indexed arrays are good Bash, though the shared REPLY variable gives the function an implicit output."
+      },
+      "source": "2026/day04/bash/solution.sh"
+    },
+    {
+      "id": "clojure",
+      "name": "Clojure",
+      "status": "solved",
+      "part1": "7936",
+      "part2": "1532",
+      "correct": {
+        "part1": true,
+        "part2": true
+      },
+      "runtimeMs": 948.39,
+      "memoryMB": 182.61,
+      "loc": 28,
+      "idiomatic": {
+        "score": 8,
+        "judge": "gpt-6.2-sol",
+        "notes": "The sequence pipeline and transducer are idiomatic Clojure, while the period check uses a lower-level loop with JVM string access and a mutable char array."
+      },
+      "source": "2026/day04/clojure/solution.clj"
+    },
+    {
+      "id": "lisp",
+      "name": "Common Lisp",
+      "status": "solved",
+      "part1": "7936",
+      "part2": "1532",
+      "correct": {
+        "part1": true,
+        "part2": true
+      },
+      "runtimeMs": 39.62,
+      "memoryMB": 48.67,
+      "loc": 40,
+      "idiomatic": {
+        "score": 9,
+        "judge": "gpt-6.2-sol",
+        "notes": "The solution uses with-open-file, LOOP clauses, a predicate named with -p, and reduce with :key in a natural Common Lisp style."
+      },
+      "source": "2026/day04/lisp/solution.lisp"
+    },
+    {
+      "id": "coldfusion",
+      "name": "ColdFusion",
+      "status": "solved",
+      "part1": "7936",
+      "part2": "1532",
+      "correct": {
+        "part1": true,
+        "part2": true
+      },
+      "runtimeMs": 2951,
+      "memoryMB": 996,
+      "loc": 33,
+      "idiomatic": {
+        "score": 7,
+        "judge": "gpt-6.2-sol",
+        "notes": "The CFScript uses native file and array helpers, but toCharArray reaches into Java for ordinary string traversal."
+      },
+      "source": "2026/day04/coldfusion/solution.cfm"
+    }
+  ],
+  "updatedAt": "2026-12-08T15:35:58Z"
+}

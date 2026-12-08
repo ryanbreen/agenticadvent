@@ -1,0 +1,333 @@
+{
+  "year": 2026,
+  "day": 2,
+  "title": "Fulminating Farmland",
+  "stars": 2,
+  "answers": {
+    "part1": "3564",
+    "part2": "5713"
+  },
+  "languages": [
+    {
+      "id": "arm64",
+      "name": "ARM64 Assembly",
+      "status": "solved",
+      "part1": "3564",
+      "part2": "5713",
+      "correct": {
+        "part1": true,
+        "part2": true
+      },
+      "runtimeMs": 5.3,
+      "memoryMB": 1.69,
+      "loc": 116,
+      "idiomatic": {
+        "score": 8,
+        "judge": "gpt-6.2-sol",
+        "notes": "The Apple ARM64 calling convention, indexed loads, and conditional selects are handled cleanly, although one fixed-size read can leave input unread."
+      },
+      "source": "2026/day02/arm64/solution.s"
+    },
+    {
+      "id": "c",
+      "name": "C",
+      "status": "solved",
+      "part1": "3564",
+      "part2": "5713",
+      "correct": {
+        "part1": true,
+        "part2": true
+      },
+      "runtimeMs": 5.2,
+      "memoryMB": 1.8,
+      "loc": 57,
+      "idiomatic": {
+        "score": 7,
+        "judge": "gpt-6.2-sol",
+        "notes": "The fixed array and memchr lookup are natural C, but the file-loading code leaves the seek results unchecked and adds a terminator it never uses."
+      },
+      "source": "2026/day02/c/solution.c"
+    },
+    {
+      "id": "cpp",
+      "name": "C++",
+      "status": "solved",
+      "part1": "3564",
+      "part2": "5713",
+      "correct": {
+        "part1": true,
+        "part2": true
+      },
+      "runtimeMs": 5.86,
+      "memoryMB": 1.81,
+      "loc": 44,
+      "idiomatic": {
+        "score": 8,
+        "judge": "gpt-6.2-sol",
+        "notes": "RAII streams, std::array, and constexpr std::string_view fit modern C++, though the greedy loop could carry the distance it already found."
+      },
+      "source": "2026/day02/cpp/solution.cpp"
+    },
+    {
+      "id": "rust",
+      "name": "Rust",
+      "status": "solved",
+      "part1": "3564",
+      "part2": "5713",
+      "correct": {
+        "part1": true,
+        "part2": true
+      },
+      "runtimeMs": 6.36,
+      "memoryMB": 2.03,
+      "loc": 56,
+      "idiomatic": {
+        "score": 9,
+        "judge": "gpt-6.2-sol",
+        "notes": "The slice-based helpers, fallible iterator collection, and max_by_key search express the work directly in Rust."
+      },
+      "source": "2026/day02/rust/src/main.rs"
+    },
+    {
+      "id": "zig",
+      "name": "Zig",
+      "status": "solved",
+      "part1": "3564",
+      "part2": "5713",
+      "correct": {
+        "part1": true,
+        "part2": true
+      },
+      "runtimeMs": 6.66,
+      "memoryMB": 2.06,
+      "loc": 63,
+      "idiomatic": {
+        "score": 8,
+        "judge": "gpt-6.2-sol",
+        "notes": "Optional decoding with orelse continue and explicit allocator use fit Zig, though std.debug.print sends the answers to stderr."
+      },
+      "source": "2026/day02/zig/solution.zig"
+    },
+    {
+      "id": "go",
+      "name": "Go",
+      "status": "solved",
+      "part1": "3564",
+      "part2": "5713",
+      "correct": {
+        "part1": true,
+        "part2": true
+      },
+      "runtimeMs": 6.83,
+      "memoryMB": 4.61,
+      "loc": 48,
+      "idiomatic": {
+        "score": 8,
+        "judge": "gpt-6.2-sol",
+        "notes": "The byte loops, fixed-size array, and explicit I/O error handling read naturally in Go, though an unchecked IndexByte result can become a negative array index."
+      },
+      "source": "2026/day02/go/solution.go"
+    },
+    {
+      "id": "java",
+      "name": "Java",
+      "status": "solved",
+      "part1": "3564",
+      "part2": "5713",
+      "correct": {
+        "part1": true,
+        "part2": true
+      },
+      "runtimeMs": 37.51,
+      "memoryMB": 44.55,
+      "loc": 49,
+      "idiomatic": {
+        "score": 8,
+        "judge": "gpt-6.2-sol",
+        "notes": "The NIO file read, primitive arrays, and Math.floorMod are natural Java, though main does all the parsing and solving itself."
+      },
+      "source": "2026/day02/java/Solution.java"
+    },
+    {
+      "id": "node",
+      "name": "Node.js",
+      "status": "solved",
+      "part1": "3564",
+      "part2": "5713",
+      "correct": {
+        "part1": true,
+        "part2": true
+      },
+      "runtimeMs": 26.54,
+      "memoryMB": 41.16,
+      "loc": 37,
+      "idiomatic": {
+        "score": 8,
+        "judge": "gpt-6.2-sol",
+        "notes": "The ESM imports and file-relative input are natural Node.js, though both solver functions depend on a module-level program array."
+      },
+      "source": "2026/day02/node/solution.js"
+    },
+    {
+      "id": "python",
+      "name": "Python",
+      "status": "solved",
+      "part1": "3564",
+      "part2": "5713",
+      "correct": {
+        "part1": true,
+        "part2": true
+      },
+      "runtimeMs": 26.07,
+      "memoryMB": 14.52,
+      "loc": 31,
+      "idiomatic": {
+        "score": 8,
+        "judge": "gpt-6.2-sol",
+        "notes": "Pathlib, Counter, and direct loops read naturally in Python, though both solver functions depend on input read at import time."
+      },
+      "source": "2026/day02/python/solution.py"
+    },
+    {
+      "id": "ruby",
+      "name": "Ruby",
+      "status": "solved",
+      "part1": "3564",
+      "part2": "5713",
+      "correct": {
+        "part1": true,
+        "part2": true
+      },
+      "runtimeMs": 38.04,
+      "memoryMB": 17.95,
+      "loc": 26,
+      "idiomatic": {
+        "score": 9,
+        "judge": "gpt-6.2-sol",
+        "notes": "Hash tallying and max_by express the greedy selection naturally in Ruby, though the mutable two-slot accumulator makes the first pass harder to read."
+      },
+      "source": "2026/day02/ruby/solution.rb"
+    },
+    {
+      "id": "php",
+      "name": "PHP",
+      "status": "solved",
+      "part1": "3564",
+      "part2": "5713",
+      "correct": {
+        "part1": true,
+        "part2": true
+      },
+      "runtimeMs": 43.59,
+      "memoryMB": 25.94,
+      "loc": 49,
+      "idiomatic": {
+        "score": 8,
+        "judge": "gpt-6.2-sol",
+        "notes": "Strict types, typed helpers, and straightforward foreach loops fit PHP, though the parser duplicates the color alphabet in its regular expression."
+      },
+      "source": "2026/day02/php/solution.php"
+    },
+    {
+      "id": "perl",
+      "name": "Perl",
+      "status": "solved",
+      "part1": "3564",
+      "part2": "5713",
+      "correct": {
+        "part1": true,
+        "part2": true
+      },
+      "runtimeMs": 8.25,
+      "memoryMB": 4.77,
+      "loc": 40,
+      "idiomatic": {
+        "score": 9,
+        "judge": "gpt-6.2-sol",
+        "notes": "Three-argument open, a hash slice for lookup, and a statement modifier for tallying make this compact, recognizable Perl."
+      },
+      "source": "2026/day02/perl/solution.pl"
+    },
+    {
+      "id": "bash",
+      "name": "Bash",
+      "status": "solved",
+      "part1": "3564",
+      "part2": "5713",
+      "correct": {
+        "part1": true,
+        "part2": true
+      },
+      "runtimeMs": 24.63,
+      "memoryMB": 7.09,
+      "loc": 29,
+      "idiomatic": {
+        "score": 7,
+        "judge": "gpt-6.2-sol",
+        "notes": "Associative arrays and arithmetic loops are natural Bash for this task, though the script never checks whether read succeeded."
+      },
+      "source": "2026/day02/bash/solution.sh"
+    },
+    {
+      "id": "clojure",
+      "name": "Clojure",
+      "status": "solved",
+      "part1": "3564",
+      "part2": "5713",
+      "correct": {
+        "part1": true,
+        "part2": true
+      },
+      "runtimeMs": 387.71,
+      "memoryMB": 134.05,
+      "loc": 30,
+      "idiomatic": {
+        "score": 9,
+        "judge": "gpt-6.2-sol",
+        "notes": "The solution uses reduce for the first traversal and frequencies with loop and recur for the evolving counts in the second."
+      },
+      "source": "2026/day02/clojure/solution.clj"
+    },
+    {
+      "id": "lisp",
+      "name": "Common Lisp",
+      "status": "solved",
+      "part1": "3564",
+      "part2": "5713",
+      "correct": {
+        "part1": true,
+        "part2": true
+      },
+      "runtimeMs": 29.61,
+      "memoryMB": 44.33,
+      "loc": 37,
+      "idiomatic": {
+        "score": 9,
+        "judge": "gpt-6.2-sol",
+        "notes": "The solution uses with-open-file, LOOP accumulation, and generalized-place updates naturally in Common Lisp."
+      },
+      "source": "2026/day02/lisp/solution.lisp"
+    },
+    {
+      "id": "coldfusion",
+      "name": "ColdFusion",
+      "status": "solved",
+      "part1": "3564",
+      "part2": "5713",
+      "correct": {
+        "part1": true,
+        "part2": true
+      },
+      "runtimeMs": 2630.08,
+      "memoryMB": 1013.56,
+      "loc": 40,
+      "idiomatic": {
+        "score": 6,
+        "judge": "gpt-6.2-sol",
+        "notes": "The CFScript relies on Java string methods for character iteration and lookup, which forces index conversions when accessing CFML arrays."
+      },
+      "source": "2026/day02/coldfusion/solution.cfm"
+    }
+  ],
+  "updatedAt": "2026-12-08T15:31:38Z"
+}

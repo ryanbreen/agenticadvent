@@ -1,0 +1,67 @@
+{
+  "judge": "gpt-6.2-sol",
+  "arm64": {
+    "score": 8,
+    "notes": "The Apple ARM64 calling convention, indexed loads, and conditional selects are handled cleanly, although one fixed-size read can leave input unread."
+  },
+  "c": {
+    "score": 7,
+    "notes": "The fixed array and memchr lookup are natural C, but the file-loading code leaves the seek results unchecked and adds a terminator it never uses."
+  },
+  "cpp": {
+    "score": 8,
+    "notes": "RAII streams, std::array, and constexpr std::string_view fit modern C++, though the greedy loop could carry the distance it already found."
+  },
+  "rust": {
+    "score": 9,
+    "notes": "The slice-based helpers, fallible iterator collection, and max_by_key search express the work directly in Rust."
+  },
+  "zig": {
+    "score": 8,
+    "notes": "Optional decoding with orelse continue and explicit allocator use fit Zig, though std.debug.print sends the answers to stderr."
+  },
+  "go": {
+    "score": 8,
+    "notes": "The byte loops, fixed-size array, and explicit I/O error handling read naturally in Go, though an unchecked IndexByte result can become a negative array index."
+  },
+  "java": {
+    "score": 8,
+    "notes": "The NIO file read, primitive arrays, and Math.floorMod are natural Java, though main does all the parsing and solving itself."
+  },
+  "node": {
+    "score": 8,
+    "notes": "The ESM imports and file-relative input are natural Node.js, though both solver functions depend on a module-level program array."
+  },
+  "python": {
+    "score": 8,
+    "notes": "Pathlib, Counter, and direct loops read naturally in Python, though both solver functions depend on input read at import time."
+  },
+  "ruby": {
+    "score": 9,
+    "notes": "Hash tallying and max_by express the greedy selection naturally in Ruby, though the mutable two-slot accumulator makes the first pass harder to read."
+  },
+  "php": {
+    "score": 8,
+    "notes": "Strict types, typed helpers, and straightforward foreach loops fit PHP, though the parser duplicates the color alphabet in its regular expression."
+  },
+  "perl": {
+    "score": 9,
+    "notes": "Three-argument open, a hash slice for lookup, and a statement modifier for tallying make this compact, recognizable Perl."
+  },
+  "bash": {
+    "score": 7,
+    "notes": "Associative arrays and arithmetic loops are natural Bash for this task, though the script never checks whether read succeeded."
+  },
+  "clojure": {
+    "score": 9,
+    "notes": "The solution uses reduce for the first traversal and frequencies with loop and recur for the evolving counts in the second."
+  },
+  "lisp": {
+    "score": 9,
+    "notes": "The solution uses with-open-file, LOOP accumulation, and generalized-place updates naturally in Common Lisp."
+  },
+  "coldfusion": {
+    "score": 6,
+    "notes": "The CFScript relies on Java string methods for character iteration and lookup, which forces index conversions when accessing CFML arrays."
+  }
+}

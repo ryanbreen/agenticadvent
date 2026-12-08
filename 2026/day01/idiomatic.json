@@ -1,0 +1,67 @@
+{
+  "judge": "gpt-6.2-sol",
+  "arm64": {
+    "score": 8,
+    "notes": "The code uses post-indexed loads and scaled array addressing naturally, though the numbered branches make the register-heavy ranking loop harder to follow."
+  },
+  "c": {
+    "score": 8,
+    "notes": "The fixed-size tally and standard stdio loop fit the bounded IDs, though the loop treats a failed read the same as end of input."
+  },
+  "cpp": {
+    "score": 8,
+    "notes": "RAII streams, structured bindings, and partial_sort fit the task well, though a named record would make the count and ID easier to distinguish."
+  },
+  "rust": {
+    "score": 9,
+    "notes": "HashMap's entry API and iterator-based products express the tally and ranking clearly, with a separate vector to hold the parsed IDs."
+  },
+  "zig": {
+    "score": 9,
+    "notes": "The code keeps allocation and cleanup explicit with defer and uses try and standard library slices throughout."
+  },
+  "go": {
+    "score": 9,
+    "notes": "A scanner, a map of counts, and explicit error checks make the solution read like a straightforward Go command."
+  },
+  "java": {
+    "score": 8,
+    "notes": "The primitive tally and comparator-based streams are familiar Java, though the ranking boxes and sorts the same IDs twice."
+  },
+  "node": {
+    "score": 8,
+    "notes": "Map, nullish coalescing, and destructuring make the tally concise, though the file path goes through more conversions than readFileSync needs."
+  },
+  "python": {
+    "score": 10,
+    "notes": "Path, Counter, and prod express the whole task directly in a few readable lines."
+  },
+  "ruby": {
+    "score": 8,
+    "notes": "The chain of tally, sort_by, and reduce reads naturally in Ruby, though converting IDs after tallying makes the code convert each distinct ID twice."
+  },
+  "php": {
+    "score": 8,
+    "notes": "Array_count_values and the spaceship comparator fit the task well, though a failed file read flows directly into the tally."
+  },
+  "perl": {
+    "score": 9,
+    "notes": "The lexical filehandle, hash increments, and sort block make the tally and ranking natural Perl."
+  },
+  "bash": {
+    "score": 8,
+    "notes": "The sort and uniq pipeline is classic shell, though the arithmetic loop can interpret leading-zero IDs as octal."
+  },
+  "clojure": {
+    "score": 9,
+    "notes": "Thread-last pipelines, frequencies, and sort-by keep the transformation clear and use the standard library well."
+  },
+  "lisp": {
+    "score": 9,
+    "notes": "The LOOP forms, hash-table counting with incf, and keyed sort and reduce make this read naturally as Common Lisp."
+  },
+  "coldfusion": {
+    "score": 8,
+    "notes": "The struct tally and array sort callback are natural CFScript, though the product helper leaves its array argument untyped."
+  }
+}

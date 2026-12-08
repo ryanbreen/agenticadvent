@@ -1,0 +1,333 @@
+{
+  "year": 2026,
+  "day": 1,
+  "title": "Dusty Shed",
+  "stars": 2,
+  "answers": {
+    "part1": "59343240",
+    "part2": "305154080"
+  },
+  "languages": [
+    {
+      "id": "arm64",
+      "name": "ARM64 Assembly",
+      "status": "solved",
+      "part1": "59343240",
+      "part2": "305154080",
+      "correct": {
+        "part1": true,
+        "part2": true
+      },
+      "runtimeMs": 11.2,
+      "memoryMB": 1.7,
+      "loc": 141,
+      "idiomatic": {
+        "score": 8,
+        "judge": "gpt-6.2-sol",
+        "notes": "The code uses post-indexed loads and scaled array addressing naturally, though the numbered branches make the register-heavy ranking loop harder to follow."
+      },
+      "source": "2026/day01/arm64/solution.s"
+    },
+    {
+      "id": "c",
+      "name": "C",
+      "status": "solved",
+      "part1": "59343240",
+      "part2": "305154080",
+      "correct": {
+        "part1": true,
+        "part2": true
+      },
+      "runtimeMs": 8.76,
+      "memoryMB": 1.81,
+      "loc": 43,
+      "idiomatic": {
+        "score": 8,
+        "judge": "gpt-6.2-sol",
+        "notes": "The fixed-size tally and standard stdio loop fit the bounded IDs, though the loop treats a failed read the same as end of input."
+      },
+      "source": "2026/day01/c/solution.c"
+    },
+    {
+      "id": "cpp",
+      "name": "C++",
+      "status": "solved",
+      "part1": "59343240",
+      "part2": "305154080",
+      "correct": {
+        "part1": true,
+        "part2": true
+      },
+      "runtimeMs": 6.28,
+      "memoryMB": 1.86,
+      "loc": 51,
+      "idiomatic": {
+        "score": 8,
+        "judge": "gpt-6.2-sol",
+        "notes": "RAII streams, structured bindings, and partial_sort fit the task well, though a named record would make the count and ID easier to distinguish."
+      },
+      "source": "2026/day01/cpp/solution.cpp"
+    },
+    {
+      "id": "rust",
+      "name": "Rust",
+      "status": "solved",
+      "part1": "59343240",
+      "part2": "305154080",
+      "correct": {
+        "part1": true,
+        "part2": true
+      },
+      "runtimeMs": 7.13,
+      "memoryMB": 2.02,
+      "loc": 39,
+      "idiomatic": {
+        "score": 9,
+        "judge": "gpt-6.2-sol",
+        "notes": "HashMap's entry API and iterator-based products express the tally and ranking clearly, with a separate vector to hold the parsed IDs."
+      },
+      "source": "2026/day01/rust/src/main.rs"
+    },
+    {
+      "id": "zig",
+      "name": "Zig",
+      "status": "solved",
+      "part1": "59343240",
+      "part2": "305154080",
+      "correct": {
+        "part1": true,
+        "part2": true
+      },
+      "runtimeMs": 11.37,
+      "memoryMB": 2.06,
+      "loc": 42,
+      "idiomatic": {
+        "score": 9,
+        "judge": "gpt-6.2-sol",
+        "notes": "The code keeps allocation and cleanup explicit with defer and uses try and standard library slices throughout."
+      },
+      "source": "2026/day01/zig/solution.zig"
+    },
+    {
+      "id": "go",
+      "name": "Go",
+      "status": "solved",
+      "part1": "59343240",
+      "part2": "305154080",
+      "correct": {
+        "part1": true,
+        "part2": true
+      },
+      "runtimeMs": 8.12,
+      "memoryMB": 4.81,
+      "loc": 61,
+      "idiomatic": {
+        "score": 9,
+        "judge": "gpt-6.2-sol",
+        "notes": "A scanner, a map of counts, and explicit error checks make the solution read like a straightforward Go command."
+      },
+      "source": "2026/day01/go/solution.go"
+    },
+    {
+      "id": "java",
+      "name": "Java",
+      "status": "solved",
+      "part1": "59343240",
+      "part2": "305154080",
+      "correct": {
+        "part1": true,
+        "part2": true
+      },
+      "runtimeMs": 66.92,
+      "memoryMB": 47.23,
+      "loc": 32,
+      "idiomatic": {
+        "score": 8,
+        "judge": "gpt-6.2-sol",
+        "notes": "The primitive tally and comparator-based streams are familiar Java, though the ranking boxes and sorts the same IDs twice."
+      },
+      "source": "2026/day01/java/Solution.java"
+    },
+    {
+      "id": "node",
+      "name": "Node.js",
+      "status": "solved",
+      "part1": "59343240",
+      "part2": "305154080",
+      "correct": {
+        "part1": true,
+        "part2": true
+      },
+      "runtimeMs": 42.4,
+      "memoryMB": 41.52,
+      "loc": 20,
+      "idiomatic": {
+        "score": 8,
+        "judge": "gpt-6.2-sol",
+        "notes": "Map, nullish coalescing, and destructuring make the tally concise, though the file path goes through more conversions than readFileSync needs."
+      },
+      "source": "2026/day01/node/solution.js"
+    },
+    {
+      "id": "python",
+      "name": "Python",
+      "status": "solved",
+      "part1": "59343240",
+      "part2": "305154080",
+      "correct": {
+        "part1": true,
+        "part2": true
+      },
+      "runtimeMs": 33.77,
+      "memoryMB": 14.83,
+      "loc": 7,
+      "idiomatic": {
+        "score": 10,
+        "judge": "gpt-6.2-sol",
+        "notes": "Path, Counter, and prod express the whole task directly in a few readable lines."
+      },
+      "source": "2026/day01/python/solution.py"
+    },
+    {
+      "id": "ruby",
+      "name": "Ruby",
+      "status": "solved",
+      "part1": "59343240",
+      "part2": "305154080",
+      "correct": {
+        "part1": true,
+        "part2": true
+      },
+      "runtimeMs": 69.48,
+      "memoryMB": 18.2,
+      "loc": 4,
+      "idiomatic": {
+        "score": 8,
+        "judge": "gpt-6.2-sol",
+        "notes": "The chain of tally, sort_by, and reduce reads naturally in Ruby, though converting IDs after tallying makes the code convert each distinct ID twice."
+      },
+      "source": "2026/day01/ruby/solution.rb"
+    },
+    {
+      "id": "php",
+      "name": "PHP",
+      "status": "solved",
+      "part1": "59343240",
+      "part2": "305154080",
+      "correct": {
+        "part1": true,
+        "part2": true
+      },
+      "runtimeMs": 86.65,
+      "memoryMB": 26.34,
+      "loc": 9,
+      "idiomatic": {
+        "score": 8,
+        "judge": "gpt-6.2-sol",
+        "notes": "Array_count_values and the spaceship comparator fit the task well, though a failed file read flows directly into the tally."
+      },
+      "source": "2026/day01/php/solution.php"
+    },
+    {
+      "id": "perl",
+      "name": "Perl",
+      "status": "solved",
+      "part1": "59343240",
+      "part2": "305154080",
+      "correct": {
+        "part1": true,
+        "part2": true
+      },
+      "runtimeMs": 18.91,
+      "memoryMB": 4.94,
+      "loc": 18,
+      "idiomatic": {
+        "score": 9,
+        "judge": "gpt-6.2-sol",
+        "notes": "The lexical filehandle, hash increments, and sort block make the tally and ranking natural Perl."
+      },
+      "source": "2026/day01/perl/solution.pl"
+    },
+    {
+      "id": "bash",
+      "name": "Bash",
+      "status": "solved",
+      "part1": "59343240",
+      "part2": "305154080",
+      "correct": {
+        "part1": true,
+        "part2": true
+      },
+      "runtimeMs": 46.42,
+      "memoryMB": 7.05,
+      "loc": 11,
+      "idiomatic": {
+        "score": 8,
+        "judge": "gpt-6.2-sol",
+        "notes": "The sort and uniq pipeline is classic shell, though the arithmetic loop can interpret leading-zero IDs as octal."
+      },
+      "source": "2026/day01/bash/solution.sh"
+    },
+    {
+      "id": "clojure",
+      "name": "Clojure",
+      "status": "solved",
+      "part1": "59343240",
+      "part2": "305154080",
+      "correct": {
+        "part1": true,
+        "part2": true
+      },
+      "runtimeMs": 1126.01,
+      "memoryMB": 129.56,
+      "loc": 19,
+      "idiomatic": {
+        "score": 9,
+        "judge": "gpt-6.2-sol",
+        "notes": "Thread-last pipelines, frequencies, and sort-by keep the transformation clear and use the standard library well."
+      },
+      "source": "2026/day01/clojure/solution.clj"
+    },
+    {
+      "id": "lisp",
+      "name": "Common Lisp",
+      "status": "solved",
+      "part1": "59343240",
+      "part2": "305154080",
+      "correct": {
+        "part1": true,
+        "part2": true
+      },
+      "runtimeMs": 37.37,
+      "memoryMB": 43.17,
+      "loc": 22,
+      "idiomatic": {
+        "score": 9,
+        "judge": "gpt-6.2-sol",
+        "notes": "The LOOP forms, hash-table counting with incf, and keyed sort and reduce make this read naturally as Common Lisp."
+      },
+      "source": "2026/day01/lisp/solution.lisp"
+    },
+    {
+      "id": "coldfusion",
+      "name": "ColdFusion",
+      "status": "solved",
+      "part1": "59343240",
+      "part2": "305154080",
+      "correct": {
+        "part1": true,
+        "part2": true
+      },
+      "runtimeMs": 5003.5,
+      "memoryMB": 960.55,
+      "loc": 21,
+      "idiomatic": {
+        "score": 8,
+        "judge": "gpt-6.2-sol",
+        "notes": "The struct tally and array sort callback are natural CFScript, though the product helper leaves its array argument untyped."
+      },
+      "source": "2026/day01/coldfusion/solution.cfm"
+    }
+  ],
+  "updatedAt": "2026-12-08T15:34:54Z"
+}

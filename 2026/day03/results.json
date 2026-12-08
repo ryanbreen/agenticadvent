@@ -1,0 +1,333 @@
+{
+  "year": 2026,
+  "day": 3,
+  "title": "Foggy Forest",
+  "stars": 2,
+  "answers": {
+    "part1": "281",
+    "part2": "944"
+  },
+  "languages": [
+    {
+      "id": "arm64",
+      "name": "ARM64 Assembly",
+      "status": "solved",
+      "part1": "281",
+      "part2": "944",
+      "correct": {
+        "part1": true,
+        "part2": true
+      },
+      "runtimeMs": 12.03,
+      "memoryMB": 1.75,
+      "loc": 126,
+      "idiomatic": {
+        "score": 9,
+        "judge": "gpt-6.2-sol",
+        "notes": "The code follows macOS ARM64 calling conventions and uses paired loads, post-indexed addressing, and multiply-add instructions to express the inner loop directly."
+      },
+      "source": "2026/day03/arm64/solution.s"
+    },
+    {
+      "id": "c",
+      "name": "C",
+      "status": "solved",
+      "part1": "281",
+      "part2": "944",
+      "correct": {
+        "part1": true,
+        "part2": true
+      },
+      "runtimeMs": 11.91,
+      "memoryMB": 1.89,
+      "loc": 71,
+      "idiomatic": {
+        "score": 8,
+        "judge": "gpt-6.2-sol",
+        "notes": "The stdio input loop, static helpers, and point compound literal are natural C, though the file-scope mutable state couples parsing and counting."
+      },
+      "source": "2026/day03/c/solution.c"
+    },
+    {
+      "id": "cpp",
+      "name": "C++",
+      "status": "solved",
+      "part1": "281",
+      "part2": "944",
+      "correct": {
+        "part1": true,
+        "part2": true
+      },
+      "runtimeMs": 13.84,
+      "memoryMB": 1.92,
+      "loc": 57,
+      "idiomatic": {
+        "score": 8,
+        "judge": "gpt-6.2-sol",
+        "notes": "RAII streams, standard containers, and structured bindings fit C++17 well, though the parser leaves file-open failures to be inferred from an empty tree list."
+      },
+      "source": "2026/day03/cpp/solution.cpp"
+    },
+    {
+      "id": "rust",
+      "name": "Rust",
+      "status": "solved",
+      "part1": "281",
+      "part2": "944",
+      "correct": {
+        "part1": true,
+        "part2": true
+      },
+      "runtimeMs": 14.48,
+      "memoryMB": 2.14,
+      "loc": 61,
+      "idiomatic": {
+        "score": 9,
+        "judge": "gpt-6.2-sol",
+        "notes": "The Forest methods use borrowed input, range checks, and a natural mix of iterator combinators and explicit loops."
+      },
+      "source": "2026/day03/rust/src/main.rs"
+    },
+    {
+      "id": "zig",
+      "name": "Zig",
+      "status": "solved",
+      "part1": "281",
+      "part2": "944",
+      "correct": {
+        "part1": true,
+        "part2": true
+      },
+      "runtimeMs": 17.09,
+      "memoryMB": 2.08,
+      "loc": 51,
+      "idiomatic": {
+        "score": 8,
+        "judge": "gpt-6.2-sol",
+        "notes": "Arena allocation, error propagation with try, and explicit index casts fit Zig well, though std.debug.print sends the answers to stderr."
+      },
+      "source": "2026/day03/zig/solution.zig"
+    },
+    {
+      "id": "go",
+      "name": "Go",
+      "status": "solved",
+      "part1": "281",
+      "part2": "944",
+      "correct": {
+        "part1": true,
+        "part2": true
+      },
+      "runtimeMs": 35.52,
+      "memoryMB": 4.75,
+      "loc": 70,
+      "idiomatic": {
+        "score": 9,
+        "judge": "gpt-6.2-sol",
+        "notes": "The scanner loop, deferred close, explicit error handling, and small grid methods are all straightforward Go."
+      },
+      "source": "2026/day03/go/solution.go"
+    },
+    {
+      "id": "java",
+      "name": "Java",
+      "status": "solved",
+      "part1": "281",
+      "part2": "944",
+      "correct": {
+        "part1": true,
+        "part2": true
+      },
+      "runtimeMs": 77.72,
+      "memoryMB": 46.91,
+      "loc": 43,
+      "idiomatic": {
+        "score": 8,
+        "judge": "gpt-6.2-sol",
+        "notes": "The NIO file read and primitive arrays suit the task, though main handles parsing, counting, and reporting and the point arrays obscure the coordinate names."
+      },
+      "source": "2026/day03/java/Solution.java"
+    },
+    {
+      "id": "node",
+      "name": "Node.js",
+      "status": "solved",
+      "part1": "281",
+      "part2": "944",
+      "correct": {
+        "part1": true,
+        "part2": true
+      },
+      "runtimeMs": 51.66,
+      "memoryMB": 49.19,
+      "loc": 35,
+      "idiomatic": {
+        "score": 9,
+        "judge": "gpt-6.2-sol",
+        "notes": "ES module imports, destructuring in for-of loops, and typed-array lookups make the code natural for a small Node script."
+      },
+      "source": "2026/day03/node/solution.js"
+    },
+    {
+      "id": "python",
+      "name": "Python",
+      "status": "solved",
+      "part1": "281",
+      "part2": "944",
+      "correct": {
+        "part1": true,
+        "part2": true
+      },
+      "runtimeMs": 175.69,
+      "memoryMB": 14.41,
+      "loc": 22,
+      "idiomatic": {
+        "score": 8,
+        "judge": "gpt-6.2-sol",
+        "notes": "The coordinate set comprehension and keyword-only option are idiomatic Python, though the module reads input on import and the counter depends on that global state."
+      },
+      "source": "2026/day03/python/solution.py"
+    },
+    {
+      "id": "ruby",
+      "name": "Ruby",
+      "status": "solved",
+      "part1": "281",
+      "part2": "944",
+      "correct": {
+        "part1": true,
+        "part2": true
+      },
+      "runtimeMs": 538.5,
+      "memoryMB": 18.75,
+      "loc": 24,
+      "idiomatic": {
+        "score": 8,
+        "judge": "gpt-6.2-sol",
+        "notes": "Block destructuring, guard clauses, and keyword arguments read naturally in Ruby, though the separate lookup lambda adds indirection to a small script."
+      },
+      "source": "2026/day03/ruby/solution.rb"
+    },
+    {
+      "id": "php",
+      "name": "PHP",
+      "status": "solved",
+      "part1": "281",
+      "part2": "944",
+      "correct": {
+        "part1": true,
+        "part2": true
+      },
+      "runtimeMs": 88.7,
+      "memoryMB": 26.06,
+      "loc": 40,
+      "idiomatic": {
+        "score": 9,
+        "judge": "gpt-6.2-sol",
+        "notes": "Strict types, array destructuring in foreach, and a typed arrow function fit PHP well, though the script assumes file() succeeds."
+      },
+      "source": "2026/day03/php/solution.php"
+    },
+    {
+      "id": "perl",
+      "name": "Perl",
+      "status": "solved",
+      "part1": "281",
+      "part2": "944",
+      "correct": {
+        "part1": true,
+        "part2": true
+      },
+      "runtimeMs": 354.23,
+      "memoryMB": 5.39,
+      "loc": 44,
+      "idiomatic": {
+        "score": 8,
+        "judge": "gpt-6.2-sol",
+        "notes": "Lexical filehandles, list-context chomp, and statement modifiers are idiomatic Perl, though the counting subs rely on file-scoped lexicals for their inputs."
+      },
+      "source": "2026/day03/perl/solution.pl"
+    },
+    {
+      "id": "bash",
+      "name": "Bash",
+      "status": "solved",
+      "part1": "281",
+      "part2": "944",
+      "correct": {
+        "part1": true,
+        "part2": true
+      },
+      "runtimeMs": 19243,
+      "memoryMB": 7.42,
+      "loc": 40,
+      "idiomatic": {
+        "score": 8,
+        "judge": "gpt-6.2-sol",
+        "notes": "The read loop, arithmetic expressions, and associative-array lookups are natural Bash, though the nested loops repeat corner checks that a helper could express once."
+      },
+      "source": "2026/day03/bash/solution.sh"
+    },
+    {
+      "id": "clojure",
+      "name": "Clojure",
+      "status": "solved",
+      "part1": "281",
+      "part2": "944",
+      "correct": {
+        "part1": true,
+        "part2": true
+      },
+      "runtimeMs": 672.23,
+      "memoryMB": 188.3,
+      "loc": 46,
+      "idiomatic": {
+        "score": 8,
+        "judge": "gpt-6.2-sol",
+        "notes": "The parsing comprehension, map destructuring, and predicate naming read naturally, though nested reductions make the square test harder to follow."
+      },
+      "source": "2026/day03/clojure/solution.clj"
+    },
+    {
+      "id": "lisp",
+      "name": "Common Lisp",
+      "status": "solved",
+      "part1": "281",
+      "part2": "944",
+      "correct": {
+        "part1": true,
+        "part2": true
+      },
+      "runtimeMs": 77.5,
+      "memoryMB": 44.64,
+      "loc": 36,
+      "idiomatic": {
+        "score": 9,
+        "judge": "gpt-6.2-sol",
+        "notes": "The solution uses standard Common Lisp forms naturally, especially with-open-file, loop destructuring of cons pairs, and format for output."
+      },
+      "source": "2026/day03/lisp/solution.lisp"
+    },
+    {
+      "id": "coldfusion",
+      "name": "ColdFusion",
+      "status": "solved",
+      "part1": "281",
+      "part2": "944",
+      "correct": {
+        "part1": true,
+        "part2": true
+      },
+      "runtimeMs": 5744,
+      "memoryMB": 1065,
+      "loc": 35,
+      "idiomatic": {
+        "score": 7,
+        "judge": "gpt-6.2-sol",
+        "notes": "The CFScript file handling and array operations are familiar, though countSquares implicitly reads template-scope state and repeatedly translates zero-based coordinates to one-based array indices."
+      },
+      "source": "2026/day03/coldfusion/solution.cfm"
+    }
+  ],
+  "updatedAt": "2026-12-08T15:34:58Z"
+}
