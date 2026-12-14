@@ -2,92 +2,332 @@
   "year": 2026,
   "day": 12,
   "title": "Unfathomable Workshop",
-  "stars": 1,
+  "stars": 2,
   "answers": {
     "part1": "885753094264864",
-    "part2": null
+    "part2": "0"
   },
   "languages": [
     {
       "id": "arm64",
       "name": "ARM64 Assembly",
-      "status": "pending"
+      "status": "solved",
+      "part1": "885753094264864",
+      "part2": "0",
+      "correct": {
+        "part1": true,
+        "part2": true
+      },
+      "runtimeMs": 22.18,
+      "memoryMB": 1.89,
+      "loc": 527,
+      "idiomatic": {
+        "score": 10,
+        "judge": "gpt-6.3-astra",
+        "notes": "The routines document register roles and use paired loads and stores, scaled addressing and tail branches to keep the heap operations compact."
+      },
+      "source": "2026/day12/arm64/solution.s"
     },
     {
       "id": "c",
       "name": "C",
-      "status": "pending"
+      "status": "solved",
+      "part1": "885753094264864",
+      "part2": "0",
+      "correct": {
+        "part1": true,
+        "part2": true
+      },
+      "runtimeMs": 33.46,
+      "memoryMB": 2.91,
+      "loc": 224,
+      "idiomatic": {
+        "score": 9,
+        "judge": "gpt-6.3-astra",
+        "notes": "Small structs, fixed-size arrays and file-local helpers suit the bounded grid, though the three parallel arrays for boundary doors are easy to mix up."
+      },
+      "source": "2026/day12/c/solution.c"
     },
     {
       "id": "cpp",
       "name": "C++",
-      "status": "pending"
+      "status": "solved",
+      "part1": "885753094264864",
+      "part2": "0",
+      "correct": {
+        "part1": true,
+        "part2": true
+      },
+      "runtimeMs": 29.12,
+      "memoryMB": 2.36,
+      "loc": 206,
+      "idiomatic": {
+        "score": 9,
+        "judge": "gpt-6.3-astra",
+        "notes": "Value types, structured bindings and standard queues make the searches clear, though the two negative return codes from neighbourDoor need names."
+      },
+      "source": "2026/day12/cpp/solution.cpp"
     },
     {
       "id": "rust",
       "name": "Rust",
-      "status": "pending"
+      "status": "solved",
+      "part1": "885753094264864",
+      "part2": "0",
+      "correct": {
+        "part1": true,
+        "part2": true
+      },
+      "runtimeMs": 42.25,
+      "memoryMB": 2.84,
+      "loc": 230,
+      "idiomatic": {
+        "score": 8,
+        "judge": "gpt-6.3-astra",
+        "notes": "The Side enum and BinaryHeap with Reverse fit Rust well, but the door search collects each edge into a temporary vector just to call find."
+      },
+      "source": "2026/day12/rust/src/main.rs"
     },
     {
       "id": "zig",
       "name": "Zig",
-      "status": "pending"
+      "status": "solved",
+      "part1": "885753094264864",
+      "part2": "0",
+      "correct": {
+        "part1": true,
+        "part2": true
+      },
+      "runtimeMs": 19.75,
+      "memoryMB": 2.52,
+      "loc": 145,
+      "idiomatic": {
+        "score": 10,
+        "judge": "gpt-6.3-astra",
+        "notes": "Fixed-size matrices express the grid bounds directly, while explicit allocator arguments, defer and errdefer make ownership clear."
+      },
+      "source": "2026/day12/zig/solution.zig"
     },
     {
       "id": "go",
       "name": "Go",
-      "status": "pending"
+      "status": "solved",
+      "part1": "885753094264864",
+      "part2": "0",
+      "correct": {
+        "part1": true,
+        "part2": true
+      },
+      "runtimeMs": 137.72,
+      "memoryMB": 21.61,
+      "loc": 217,
+      "idiomatic": {
+        "score": 9,
+        "judge": "gpt-6.3-astra",
+        "notes": "Comparable structs make natural map keys and the queue implements the standard heap interface cleanly, though expand could separate graph construction from the search."
+      },
+      "source": "2026/day12/go/solution.go"
     },
     {
       "id": "java",
       "name": "Java",
-      "status": "pending"
+      "status": "solved",
+      "part1": "885753094264864",
+      "part2": "0",
+      "correct": {
+        "part1": true,
+        "part2": true
+      },
+      "runtimeMs": 103.49,
+      "memoryMB": 94.31,
+      "loc": 110,
+      "idiomatic": {
+        "score": 8,
+        "judge": "gpt-6.3-astra",
+        "notes": "The Room record and standard queues fit modern Java, but storing each priority queue entry in a long array hides the meaning of its two fields."
+      },
+      "source": "2026/day12/java/Solution.java"
     },
     {
       "id": "node",
       "name": "Node.js",
-      "status": "pending"
+      "status": "solved",
+      "part1": "885753094264864",
+      "part2": "0",
+      "correct": {
+        "part1": true,
+        "part2": true
+      },
+      "runtimeMs": 254.7,
+      "memoryMB": 87.84,
+      "loc": 177,
+      "idiomatic": {
+        "score": 8,
+        "judge": "gpt-6.3-astra",
+        "notes": "Maps, destructuring and optional chaining suit the graph traversal, though deeply nested forEach callbacks make the door connections harder to follow."
+      },
+      "source": "2026/day12/node/solution.js"
     },
     {
       "id": "python",
       "name": "Python",
-      "status": "pending"
+      "status": "solved",
+      "part1": "885753094264864",
+      "part2": "0",
+      "correct": {
+        "part1": true,
+        "part2": true
+      },
+      "runtimeMs": 316.71,
+      "memoryMB": 16.62,
+      "loc": 98,
+      "idiomatic": {
+        "score": 9,
+        "judge": "gpt-6.3-astra",
+        "notes": "Tuple keys, deque, heapq and cache make the searches concise, though reading the input at import time ties the helpers to one data set."
+      },
+      "source": "2026/day12/python/solution.py"
     },
     {
       "id": "ruby",
       "name": "Ruby",
-      "status": "pending"
+      "status": "solved",
+      "part1": "885753094264864",
+      "part2": "0",
+      "correct": {
+        "part1": true,
+        "part2": true
+      },
+      "runtimeMs": 454.97,
+      "memoryMB": 24.03,
+      "loc": 160,
+      "idiomatic": {
+        "score": 9,
+        "judge": "gpt-6.3-astra",
+        "notes": "Block destructuring, filter_map and transform_values express the room transformations naturally, though a few nested array lookups obscure the door coordinates."
+      },
+      "source": "2026/day12/ruby/solution.rb"
     },
     {
       "id": "php",
       "name": "PHP",
-      "status": "pending"
+      "status": "solved",
+      "part1": "885753094264864",
+      "part2": "0",
+      "correct": {
+        "part1": true,
+        "part2": true
+      },
+      "runtimeMs": 663.31,
+      "memoryMB": 28.0,
+      "loc": 180,
+      "idiomatic": {
+        "score": 8,
+        "judge": "gpt-6.3-astra",
+        "notes": "Array destructuring, match and SplPriorityQueue work well here, though the long block function mixes graph construction with several distance calculations."
+      },
+      "source": "2026/day12/php/solution.php"
     },
     {
       "id": "perl",
       "name": "Perl",
-      "status": "pending"
+      "status": "solved",
+      "part1": "885753094264864",
+      "part2": "0",
+      "correct": {
+        "part1": true,
+        "part2": true
+      },
+      "runtimeMs": 1720.49,
+      "memoryMB": 6.77,
+      "loc": 139,
+      "idiomatic": {
+        "score": 8,
+        "judge": "gpt-6.3-astra",
+        "notes": "Hash references and array slice swaps are natural Perl, though nested ternaries and repeated substr calls make the recursive lookup hard to read."
+      },
+      "source": "2026/day12/perl/solution.pl"
     },
     {
       "id": "bash",
       "name": "Bash",
-      "status": "pending"
+      "status": "solved",
+      "part1": "885753094264864",
+      "part2": "0",
+      "correct": {
+        "part1": true,
+        "part2": true
+      },
+      "runtimeMs": 16098,
+      "memoryMB": 7.09,
+      "loc": 128,
+      "idiomatic": {
+        "score": 8,
+        "judge": "gpt-6.3-astra",
+        "notes": "The read loop, associative arrays and nameref use Bash well, but expand leaves its working variable v global and repeats the door calculations."
+      },
+      "source": "2026/day12/bash/solution.sh"
     },
     {
       "id": "clojure",
       "name": "Clojure",
-      "status": "pending"
+      "status": "solved",
+      "part1": "885753094264864",
+      "part2": "0",
+      "correct": {
+        "part1": true,
+        "part2": true
+      },
+      "runtimeMs": 2403,
+      "memoryMB": 1335,
+      "loc": 148,
+      "idiomatic": {
+        "score": 9,
+        "judge": "gpt-6.3-astra",
+        "notes": "Destructuring, sequence transformations and update-vals keep the level logic functional while shortest confines mutation to the search."
+      },
+      "source": "2026/day12/clojure/solution.clj"
     },
     {
       "id": "lisp",
       "name": "Common Lisp",
-      "status": "pending"
+      "status": "solved",
+      "part1": "885753094264864",
+      "part2": "0",
+      "correct": {
+        "part1": true,
+        "part2": true
+      },
+      "runtimeMs": 276.52,
+      "memoryMB": 96.89,
+      "loc": 176,
+      "idiomatic": {
+        "score": 8,
+        "judge": "gpt-6.3-astra",
+        "notes": "LOOP destructuring and ROTATEF suit Common Lisp well, though using NCONC for every enqueue repeatedly walks the pending list."
+      },
+      "source": "2026/day12/lisp/solution.lisp"
     },
     {
       "id": "coldfusion",
       "name": "ColdFusion",
-      "status": "pending"
+      "status": "solved",
+      "part1": "885753094264864",
+      "part2": "0",
+      "correct": {
+        "part1": true,
+        "part2": true
+      },
+      "runtimeMs": 4642,
+      "memoryMB": 974,
+      "loc": 162,
+      "idiomatic": {
+        "score": 8,
+        "judge": "gpt-6.3-astra",
+        "notes": "The code uses local variables and structs effectively and accounts for case-insensitive keys, though mixing zero-based cells with one-based arrays adds repeated conversions."
+      },
+      "source": "2026/day12/coldfusion/solution.cfm"
     }
   ],
-  "updatedAt": "2026-12-14T13:18:31Z"
+  "updatedAt": "2026-12-14T14:05:16Z"
 }

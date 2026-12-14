@@ -1,0 +1,67 @@
+{
+  "judge": "gpt-6.3-astra",
+  "arm64": {
+    "score": 10,
+    "notes": "The routines document register roles and use paired loads and stores, scaled addressing and tail branches to keep the heap operations compact."
+  },
+  "c": {
+    "score": 9,
+    "notes": "Small structs, fixed-size arrays and file-local helpers suit the bounded grid, though the three parallel arrays for boundary doors are easy to mix up."
+  },
+  "cpp": {
+    "score": 9,
+    "notes": "Value types, structured bindings and standard queues make the searches clear, though the two negative return codes from neighbourDoor need names."
+  },
+  "rust": {
+    "score": 8,
+    "notes": "The Side enum and BinaryHeap with Reverse fit Rust well, but the door search collects each edge into a temporary vector just to call find."
+  },
+  "zig": {
+    "score": 10,
+    "notes": "Fixed-size matrices express the grid bounds directly, while explicit allocator arguments, defer and errdefer make ownership clear."
+  },
+  "go": {
+    "score": 9,
+    "notes": "Comparable structs make natural map keys and the queue implements the standard heap interface cleanly, though expand could separate graph construction from the search."
+  },
+  "java": {
+    "score": 8,
+    "notes": "The Room record and standard queues fit modern Java, but storing each priority queue entry in a long array hides the meaning of its two fields."
+  },
+  "node": {
+    "score": 8,
+    "notes": "Maps, destructuring and optional chaining suit the graph traversal, though deeply nested forEach callbacks make the door connections harder to follow."
+  },
+  "python": {
+    "score": 9,
+    "notes": "Tuple keys, deque, heapq and cache make the searches concise, though reading the input at import time ties the helpers to one data set."
+  },
+  "ruby": {
+    "score": 9,
+    "notes": "Block destructuring, filter_map and transform_values express the room transformations naturally, though a few nested array lookups obscure the door coordinates."
+  },
+  "php": {
+    "score": 8,
+    "notes": "Array destructuring, match and SplPriorityQueue work well here, though the long block function mixes graph construction with several distance calculations."
+  },
+  "perl": {
+    "score": 8,
+    "notes": "Hash references and array slice swaps are natural Perl, though nested ternaries and repeated substr calls make the recursive lookup hard to read."
+  },
+  "bash": {
+    "score": 8,
+    "notes": "The read loop, associative arrays and nameref use Bash well, but expand leaves its working variable v global and repeats the door calculations."
+  },
+  "clojure": {
+    "score": 9,
+    "notes": "Destructuring, sequence transformations and update-vals keep the level logic functional while shortest confines mutation to the search."
+  },
+  "lisp": {
+    "score": 8,
+    "notes": "LOOP destructuring and ROTATEF suit Common Lisp well, though using NCONC for every enqueue repeatedly walks the pending list."
+  },
+  "coldfusion": {
+    "score": 8,
+    "notes": "The code uses local variables and structs effectively and accounts for case-insensitive keys, though mixing zero-based cells with one-based arrays adds repeated conversions."
+  }
+}
