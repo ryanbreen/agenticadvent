@@ -1,0 +1,19 @@
+{
+  "judge": "gpt-6.3-astra",
+  "arm64": {"score": 9, "notes": "The well-documented register assignments, paired loads and stores, and conditional selects make the interval loops easy to follow."},
+  "c": {"score": 9, "notes": "Small static functions, compound literals and an in-place merge after qsort keep the interval list straightforward to manage."},
+  "cpp": {"score": 9, "notes": "Const member functions, structured bindings and standard algorithms express the interval operations clearly, though the parser relies on several unexplained token positions."},
+  "rust": {"score": 9, "notes": "Enums with associated values, slice patterns in FromStr and a reverse fold make the instruction model and execution easy to follow."},
+  "zig": {"score": 9, "notes": "Explicit allocator passing, error propagation with try and reuse of ArrayList capacity fit Zig well, though the program sends its answers through debug.print."},
+  "go": {"score": 9, "notes": "Small value receivers, explicit error returns and in-place slice merging are natural Go, though clip needlessly receives a clone of its read-only input."},
+  "java": {"score": 8, "notes": "The Instruction record and switch expressions read well, but integer condition codes and indexed long arrays leave much of the model unnamed."},
+  "node": {"score": 9, "notes": "Destructuring regex captures and interval pairs keeps the array transformations concise, though converting a missing limit to NaN is awkward."},
+  "python": {"score": 8, "notes": "The generator and defaultdict are natural choices, but the deeply nested part2 loop and repeated zip over sliced lists make the sweep harder to follow."},
+  "ruby": {"score": 10, "notes": "Named captures, a predicate ending in a question mark and well-chosen Enumerable methods like filter_map and each_with_object make each step read naturally."},
+  "php": {"score": 8, "notes": "Array destructuring and match work well here, but the parser assumes preg_match succeeds and documents its boolean flag as a string."},
+  "perl": {"score": 9, "notes": "The parser uses regex captures and defined-or naturally, and statement modifiers keep the passes over the program concise."},
+  "bash": {"score": 7, "notes": "The read loop and BASH_REMATCH are idiomatic, but the long top-level merge relies on many terse global variables and parallel arrays."},
+  "clojure": {"score": 10, "notes": "Map destructuring and small pure functions let reduce, rseq and transduce express both passes cleanly over immutable vectors."},
+  "lisp": {"score": 9, "notes": "The instruction structure, predicate naming and LOOP destructuring of dotted pairs make the interval operations read like natural Common Lisp."},
+  "coldfusion": {"score": 9, "notes": "Locally scoped variables, instruction structs and array member functions fit CFScript well, though the input pipeline packs several operations onto one line."}
+}

@@ -1,0 +1,93 @@
+{
+  "year": 2026,
+  "day": 12,
+  "title": "Unfathomable Workshop",
+  "stars": 1,
+  "answers": {
+    "part1": "885753094264864",
+    "part2": null
+  },
+  "languages": [
+    {
+      "id": "arm64",
+      "name": "ARM64 Assembly",
+      "status": "pending"
+    },
+    {
+      "id": "c",
+      "name": "C",
+      "status": "pending"
+    },
+    {
+      "id": "cpp",
+      "name": "C++",
+      "status": "pending"
+    },
+    {
+      "id": "rust",
+      "name": "Rust",
+      "status": "pending"
+    },
+    {
+      "id": "zig",
+      "name": "Zig",
+      "status": "pending"
+    },
+    {
+      "id": "go",
+      "name": "Go",
+      "status": "pending"
+    },
+    {
+      "id": "java",
+      "name": "Java",
+      "status": "pending"
+    },
+    {
+      "id": "node",
+      "name": "Node.js",
+      "status": "pending"
+    },
+    {
+      "id": "python",
+      "name": "Python",
+      "status": "pending"
+    },
+    {
+      "id": "ruby",
+      "name": "Ruby",
+      "status": "pending"
+    },
+    {
+      "id": "php",
+      "name": "PHP",
+      "status": "pending"
+    },
+    {
+      "id": "perl",
+      "name": "Perl",
+      "status": "pending"
+    },
+    {
+      "id": "bash",
+      "name": "Bash",
+      "status": "pending"
+    },
+    {
+      "id": "clojure",
+      "name": "Clojure",
+      "status": "pending"
+    },
+    {
+      "id": "lisp",
+      "name": "Common Lisp",
+      "status": "pending"
+    },
+    {
+      "id": "coldfusion",
+      "name": "ColdFusion",
+      "status": "pending"
+    }
+  ],
+  "updatedAt": "2026-12-14T13:18:31Z"
+}

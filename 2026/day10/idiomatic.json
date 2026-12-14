@@ -1,0 +1,67 @@
+{
+  "judge": "gpt-6.3-astra",
+  "arm64": {
+    "score": 10,
+    "notes": "Clear register assignments, paired saves and restores, and scaled loads make the packed search easy to follow in AArch64 assembly."
+  },
+  "c": {
+    "score": 7,
+    "notes": "The small static functions and structs are conventional C, but the code grows the heap with an unchecked realloc and never checks the input against its fixed array limits."
+  },
+  "cpp": {
+    "score": 9,
+    "notes": "Standard containers, structured bindings and a custom hash for std::array give the search clear value semantics."
+  },
+  "rust": {
+    "score": 9,
+    "notes": "Region methods use borrowed data, iterator chains and Option naturally to express the search and its possible failure."
+  },
+  "zig": {
+    "score": 7,
+    "notes": "The code passes allocators explicitly and uses defer well, but parseRegion and walkingDistances lack cleanup for allocations made before a later try fails."
+  },
+  "go": {
+    "score": 8,
+    "notes": "The room methods and explicit error returns read naturally, though distances and goalDistances repeat nearly the same queue traversal."
+  },
+  "java": {
+    "score": 8,
+    "notes": "Records give the data clear names, but buildGroup combines state enumeration, reverse indexing and distance calculation in one long method."
+  },
+  "node": {
+    "score": 9,
+    "notes": "Destructuring, typed arrays and small closures keep the packed search readable, and BigInt handles the final products cleanly."
+  },
+  "python": {
+    "score": 8,
+    "notes": "The Robot class and NumPy indexing work well together, though the sequence of searches and insertions for tracking visited states is hard to follow."
+  },
+  "ruby": {
+    "score": 9,
+    "notes": "The Region class uses predicate names, Enumerable methods and hash default blocks to express the search in familiar Ruby terms."
+  },
+  "php": {
+    "score": 8,
+    "notes": "Typed functions and associative arrays fit the problem well, though combining the same array of keys with itself makes the nearest-shelter lookup hard to read."
+  },
+  "perl": {
+    "score": 9,
+    "notes": "Paragraph mode, array and hash slices, and pack and unpack make the input and state handling concise and distinctly Perl."
+  },
+  "bash": {
+    "score": 7,
+    "notes": "The script uses local arrays and read -r well, but passing results through globals and rebuilding arrays through implicit word splitting make the search harder to maintain."
+  },
+  "clojure": {
+    "score": 8,
+    "notes": "Destructuring and loop/recur suit the search, but the flood fill builds an index it only uses for membership and then rebuilds it with zipmap."
+  },
+  "lisp": {
+    "score": 9,
+    "notes": "The region structure, local helpers in flet and keyed reductions use Common Lisp naturally, though the assignment loop is deeply nested."
+  },
+  "coldfusion": {
+    "score": 8,
+    "notes": "The code uses one-based arrays, structs and collection methods naturally, though the long broadcastCost function mixes queue management with robot movement."
+  }
+}

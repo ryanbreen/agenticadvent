@@ -1,0 +1,67 @@
+{
+  "judge": "gpt-6.3-astra",
+  "arm64": {
+    "score": 10,
+    "notes": "The documented register assignments, paired loads and stores, and rbit plus clz sequence make the search a natural fit for AArch64."
+  },
+  "c": {
+    "score": 8,
+    "notes": "Static helpers and compound literals suit C well, though the generic fields a through d make the undo records hard to follow."
+  },
+  "cpp": {
+    "score": 10,
+    "notes": "The board uses value semantics, constexpr lookup tables and standard bit operations to express the search cleanly in C++20."
+  },
+  "rust": {
+    "score": 9,
+    "notes": "The solver takes ownership of the board and uses find_map to return the first successful branch as an Option."
+  },
+  "zig": {
+    "score": 8,
+    "notes": "The u4 and u6 masks fit the problem precisely, but the solver initializer lacks errdefer cleanup if a later allocation fails."
+  },
+  "go": {
+    "score": 8,
+    "notes": "Pointer receivers and math/bits work well here, though the board mixes two independent representations of possible moves."
+  },
+  "java": {
+    "score": 7,
+    "notes": "The nested State class groups mutable data well, but sorting boxed indices and searching parallel arrays overcomplicates a six-shape cost lookup."
+  },
+  "node": {
+    "score": 8,
+    "notes": "Typed arrays and destructuring suit the search, though the Board class depends on the grid and dimensions stored outside it."
+  },
+  "python": {
+    "score": 9,
+    "notes": "Using frozenset keys for unordered directions and tuple comparisons to rank choices makes both rules easy to read."
+  },
+  "ruby": {
+    "score": 9,
+    "notes": "Predicate methods, guard clauses and Enumerable blocks keep the bitmask search readable in Ruby."
+  },
+  "php": {
+    "score": 8,
+    "notes": "Typed properties and array destructuring fit modern PHP, though the undo code relies on array length to identify each kind of change."
+  },
+  "perl": {
+    "score": 9,
+    "notes": "The solver uses map, grep and hash slices naturally, though join would form the direction key more directly than a substitution."
+  },
+  "bash": {
+    "score": 8,
+    "notes": "The functions use mapfile, associative arrays and return statuses effectively, but the main script ignores failures from seed and solve."
+  },
+  "clojure": {
+    "score": 9,
+    "notes": "The search uses assoc and some to try immutable board variants while keeping array mutation local to circuit detection."
+  },
+  "lisp": {
+    "score": 10,
+    "notes": "The solver uses a saved list tail as an undo marker and handles contradictions with a well-scoped catch/throw pair."
+  },
+  "coldfusion": {
+    "score": 7,
+    "notes": "CFScript array methods and local variables fit the language, but numbered fields in the undo records obscure what each change restores."
+  }
+}

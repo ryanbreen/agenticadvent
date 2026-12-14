@@ -1,0 +1,333 @@
+{
+  "year": 2026,
+  "day": 11,
+  "title": "Sprawling Warehouse",
+  "stars": 2,
+  "answers": {
+    "part1": "22731085",
+    "part2": "143417555920076"
+  },
+  "languages": [
+    {
+      "id": "arm64",
+      "name": "ARM64 Assembly",
+      "status": "solved",
+      "part1": "22731085",
+      "part2": "143417555920076",
+      "correct": {
+        "part1": true,
+        "part2": true
+      },
+      "runtimeMs": 12.29,
+      "memoryMB": 1.77,
+      "loc": 361,
+      "idiomatic": {
+        "score": 9,
+        "judge": "gpt-6.3-astra",
+        "notes": "The well-documented register assignments, paired loads and stores, and conditional selects make the interval loops easy to follow."
+      },
+      "source": "2026/day11/arm64/solution.s"
+    },
+    {
+      "id": "c",
+      "name": "C",
+      "status": "solved",
+      "part1": "22731085",
+      "part2": "143417555920076",
+      "correct": {
+        "part1": true,
+        "part2": true
+      },
+      "runtimeMs": 25.6,
+      "memoryMB": 6.42,
+      "loc": 118,
+      "idiomatic": {
+        "score": 9,
+        "judge": "gpt-6.3-astra",
+        "notes": "Small static functions, compound literals and an in-place merge after qsort keep the interval list straightforward to manage."
+      },
+      "source": "2026/day11/c/solution.c"
+    },
+    {
+      "id": "cpp",
+      "name": "C++",
+      "status": "solved",
+      "part1": "22731085",
+      "part2": "143417555920076",
+      "correct": {
+        "part1": true,
+        "part2": true
+      },
+      "runtimeMs": 23.64,
+      "memoryMB": 9.92,
+      "loc": 103,
+      "idiomatic": {
+        "score": 9,
+        "judge": "gpt-6.3-astra",
+        "notes": "Const member functions, structured bindings and standard algorithms express the interval operations clearly, though the parser relies on several unexplained token positions."
+      },
+      "source": "2026/day11/cpp/solution.cpp"
+    },
+    {
+      "id": "rust",
+      "name": "Rust",
+      "status": "solved",
+      "part1": "22731085",
+      "part2": "143417555920076",
+      "correct": {
+        "part1": true,
+        "part2": true
+      },
+      "runtimeMs": 19.16,
+      "memoryMB": 16.61,
+      "loc": 122,
+      "idiomatic": {
+        "score": 9,
+        "judge": "gpt-6.3-astra",
+        "notes": "Enums with associated values, slice patterns in FromStr and a reverse fold make the instruction model and execution easy to follow."
+      },
+      "source": "2026/day11/rust/src/main.rs"
+    },
+    {
+      "id": "zig",
+      "name": "Zig",
+      "status": "solved",
+      "part1": "22731085",
+      "part2": "143417555920076",
+      "correct": {
+        "part1": true,
+        "part2": true
+      },
+      "runtimeMs": 104.07,
+      "memoryMB": 24.34,
+      "loc": 122,
+      "idiomatic": {
+        "score": 9,
+        "judge": "gpt-6.3-astra",
+        "notes": "Explicit allocator passing, error propagation with try and reuse of ArrayList capacity fit Zig well, though the program sends its answers through debug.print."
+      },
+      "source": "2026/day11/zig/solution.zig"
+    },
+    {
+      "id": "go",
+      "name": "Go",
+      "status": "solved",
+      "part1": "22731085",
+      "part2": "143417555920076",
+      "correct": {
+        "part1": true,
+        "part2": true
+      },
+      "runtimeMs": 79.95,
+      "memoryMB": 33.59,
+      "loc": 165,
+      "idiomatic": {
+        "score": 9,
+        "judge": "gpt-6.3-astra",
+        "notes": "Small value receivers, explicit error returns and in-place slice merging are natural Go, though clip needlessly receives a clone of its read-only input."
+      },
+      "source": "2026/day11/go/solution.go"
+    },
+    {
+      "id": "java",
+      "name": "Java",
+      "status": "solved",
+      "part1": "22731085",
+      "part2": "143417555920076",
+      "correct": {
+        "part1": true,
+        "part2": true
+      },
+      "runtimeMs": 113.68,
+      "memoryMB": 110.3,
+      "loc": 81,
+      "idiomatic": {
+        "score": 8,
+        "judge": "gpt-6.3-astra",
+        "notes": "The Instruction record and switch expressions read well, but integer condition codes and indexed long arrays leave much of the model unnamed."
+      },
+      "source": "2026/day11/java/Solution.java"
+    },
+    {
+      "id": "node",
+      "name": "Node.js",
+      "status": "solved",
+      "part1": "22731085",
+      "part2": "143417555920076",
+      "correct": {
+        "part1": true,
+        "part2": true
+      },
+      "runtimeMs": 391.21,
+      "memoryMB": 167.89,
+      "loc": 66,
+      "idiomatic": {
+        "score": 9,
+        "judge": "gpt-6.3-astra",
+        "notes": "Destructuring regex captures and interval pairs keeps the array transformations concise, though converting a missing limit to NaN is awkward."
+      },
+      "source": "2026/day11/node/solution.js"
+    },
+    {
+      "id": "python",
+      "name": "Python",
+      "status": "solved",
+      "part1": "22731085",
+      "part2": "143417555920076",
+      "correct": {
+        "part1": true,
+        "part2": true
+      },
+      "runtimeMs": 47.82,
+      "memoryMB": 15.58,
+      "loc": 56,
+      "idiomatic": {
+        "score": 8,
+        "judge": "gpt-6.3-astra",
+        "notes": "The generator and defaultdict are natural choices, but the deeply nested part2 loop and repeated zip over sliced lists make the sweep harder to follow."
+      },
+      "source": "2026/day11/python/solution.py"
+    },
+    {
+      "id": "ruby",
+      "name": "Ruby",
+      "status": "solved",
+      "part1": "22731085",
+      "part2": "143417555920076",
+      "correct": {
+        "part1": true,
+        "part2": true
+      },
+      "runtimeMs": 801.11,
+      "memoryMB": 57.47,
+      "loc": 59,
+      "idiomatic": {
+        "score": 10,
+        "judge": "gpt-6.3-astra",
+        "notes": "Named captures, a predicate ending in a question mark and well-chosen Enumerable methods like filter_map and each_with_object make each step read naturally."
+      },
+      "source": "2026/day11/ruby/solution.rb"
+    },
+    {
+      "id": "php",
+      "name": "PHP",
+      "status": "solved",
+      "part1": "22731085",
+      "part2": "143417555920076",
+      "correct": {
+        "part1": true,
+        "part2": true
+      },
+      "runtimeMs": 158.55,
+      "memoryMB": 26.7,
+      "loc": 78,
+      "idiomatic": {
+        "score": 8,
+        "judge": "gpt-6.3-astra",
+        "notes": "Array destructuring and match work well here, but the parser assumes preg_match succeeds and documents its boolean flag as a string."
+      },
+      "source": "2026/day11/php/solution.php"
+    },
+    {
+      "id": "perl",
+      "name": "Perl",
+      "status": "solved",
+      "part1": "22731085",
+      "part2": "143417555920076",
+      "correct": {
+        "part1": true,
+        "part2": true
+      },
+      "runtimeMs": 1028.66,
+      "memoryMB": 69.27,
+      "loc": 69,
+      "idiomatic": {
+        "score": 9,
+        "judge": "gpt-6.3-astra",
+        "notes": "The parser uses regex captures and defined-or naturally, and statement modifiers keep the passes over the program concise."
+      },
+      "source": "2026/day11/perl/solution.pl"
+    },
+    {
+      "id": "bash",
+      "name": "Bash",
+      "status": "solved",
+      "part1": "22731085",
+      "part2": "143417555920076",
+      "correct": {
+        "part1": true,
+        "part2": true
+      },
+      "runtimeMs": 17622,
+      "memoryMB": 60.94,
+      "loc": 79,
+      "idiomatic": {
+        "score": 7,
+        "judge": "gpt-6.3-astra",
+        "notes": "The read loop and BASH_REMATCH are idiomatic, but the long top-level merge relies on many terse global variables and parallel arrays."
+      },
+      "source": "2026/day11/bash/solution.sh"
+    },
+    {
+      "id": "clojure",
+      "name": "Clojure",
+      "status": "solved",
+      "part1": "22731085",
+      "part2": "143417555920076",
+      "correct": {
+        "part1": true,
+        "part2": true
+      },
+      "runtimeMs": 1241.02,
+      "memoryMB": 238.39,
+      "loc": 64,
+      "idiomatic": {
+        "score": 10,
+        "judge": "gpt-6.3-astra",
+        "notes": "Map destructuring and small pure functions let reduce, rseq and transduce express both passes cleanly over immutable vectors."
+      },
+      "source": "2026/day11/clojure/solution.clj"
+    },
+    {
+      "id": "lisp",
+      "name": "Common Lisp",
+      "status": "solved",
+      "part1": "22731085",
+      "part2": "143417555920076",
+      "correct": {
+        "part1": true,
+        "part2": true
+      },
+      "runtimeMs": 422.53,
+      "memoryMB": 99.62,
+      "loc": 74,
+      "idiomatic": {
+        "score": 9,
+        "judge": "gpt-6.3-astra",
+        "notes": "The instruction structure, predicate naming and LOOP destructuring of dotted pairs make the interval operations read like natural Common Lisp."
+      },
+      "source": "2026/day11/lisp/solution.lisp"
+    },
+    {
+      "id": "coldfusion",
+      "name": "ColdFusion",
+      "status": "solved",
+      "part1": "22731085",
+      "part2": "143417555920076",
+      "correct": {
+        "part1": true,
+        "part2": true
+      },
+      "runtimeMs": 8982,
+      "memoryMB": 1184,
+      "loc": 68,
+      "idiomatic": {
+        "score": 9,
+        "judge": "gpt-6.3-astra",
+        "notes": "Locally scoped variables, instruction structs and array member functions fit CFScript well, though the input pipeline packs several operations onto one line."
+      },
+      "source": "2026/day11/coldfusion/solution.cfm"
+    }
+  ],
+  "updatedAt": "2026-12-14T13:43:01Z"
+}

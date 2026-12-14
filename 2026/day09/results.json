@@ -1,0 +1,333 @@
+{
+  "year": 2026,
+  "day": 9,
+  "title": "Peaceful Parlor",
+  "stars": 2,
+  "answers": {
+    "part1": "7917554176",
+    "part2": "8650695882"
+  },
+  "languages": [
+    {
+      "id": "arm64",
+      "name": "ARM64 Assembly",
+      "status": "solved",
+      "part1": "7917554176",
+      "part2": "8650695882",
+      "correct": {
+        "part1": true,
+        "part2": true
+      },
+      "runtimeMs": 23.12,
+      "memoryMB": 2.66,
+      "loc": 428,
+      "idiomatic": {
+        "score": 10,
+        "judge": "gpt-6.3-astra",
+        "notes": "The documented register assignments, paired loads and stores, and rbit plus clz sequence make the search a natural fit for AArch64."
+      },
+      "source": "2026/day09/arm64/solution.s"
+    },
+    {
+      "id": "c",
+      "name": "C",
+      "status": "solved",
+      "part1": "7917554176",
+      "part2": "8650695882",
+      "correct": {
+        "part1": true,
+        "part2": true
+      },
+      "runtimeMs": 46.4,
+      "memoryMB": 3.72,
+      "loc": 205,
+      "idiomatic": {
+        "score": 8,
+        "judge": "gpt-6.3-astra",
+        "notes": "Static helpers and compound literals suit C well, though the generic fields a through d make the undo records hard to follow."
+      },
+      "source": "2026/day09/c/solution.c"
+    },
+    {
+      "id": "cpp",
+      "name": "C++",
+      "status": "solved",
+      "part1": "7917554176",
+      "part2": "8650695882",
+      "correct": {
+        "part1": true,
+        "part2": true
+      },
+      "runtimeMs": 241.09,
+      "memoryMB": 12.0,
+      "loc": 193,
+      "idiomatic": {
+        "score": 10,
+        "judge": "gpt-6.3-astra",
+        "notes": "The board uses value semantics, constexpr lookup tables and standard bit operations to express the search cleanly in C++20."
+      },
+      "source": "2026/day09/cpp/solution.cpp"
+    },
+    {
+      "id": "rust",
+      "name": "Rust",
+      "status": "solved",
+      "part1": "7917554176",
+      "part2": "8650695882",
+      "correct": {
+        "part1": true,
+        "part2": true
+      },
+      "runtimeMs": 272.19,
+      "memoryMB": 21.95,
+      "loc": 196,
+      "idiomatic": {
+        "score": 9,
+        "judge": "gpt-6.3-astra",
+        "notes": "The solver takes ownership of the board and uses find_map to return the first successful branch as an Option."
+      },
+      "source": "2026/day09/rust/src/main.rs"
+    },
+    {
+      "id": "zig",
+      "name": "Zig",
+      "status": "solved",
+      "part1": "7917554176",
+      "part2": "8650695882",
+      "correct": {
+        "part1": true,
+        "part2": true
+      },
+      "runtimeMs": 453.03,
+      "memoryMB": 11.97,
+      "loc": 228,
+      "idiomatic": {
+        "score": 8,
+        "judge": "gpt-6.3-astra",
+        "notes": "The u4 and u6 masks fit the problem precisely, but the solver initializer lacks errdefer cleanup if a later allocation fails."
+      },
+      "source": "2026/day09/zig/solution.zig"
+    },
+    {
+      "id": "go",
+      "name": "Go",
+      "status": "solved",
+      "part1": "7917554176",
+      "part2": "8650695882",
+      "correct": {
+        "part1": true,
+        "part2": true
+      },
+      "runtimeMs": 3709,
+      "memoryMB": 12.78,
+      "loc": 362,
+      "idiomatic": {
+        "score": 8,
+        "judge": "gpt-6.3-astra",
+        "notes": "Pointer receivers and math/bits work well here, though the board mixes two independent representations of possible moves."
+      },
+      "source": "2026/day09/go/solution.go"
+    },
+    {
+      "id": "java",
+      "name": "Java",
+      "status": "solved",
+      "part1": "7917554176",
+      "part2": "8650695882",
+      "correct": {
+        "part1": true,
+        "part2": true
+      },
+      "runtimeMs": 765,
+      "memoryMB": 289,
+      "loc": 192,
+      "idiomatic": {
+        "score": 7,
+        "judge": "gpt-6.3-astra",
+        "notes": "The nested State class groups mutable data well, but sorting boxed indices and searching parallel arrays overcomplicates a six-shape cost lookup."
+      },
+      "source": "2026/day09/java/Solution.java"
+    },
+    {
+      "id": "node",
+      "name": "Node.js",
+      "status": "solved",
+      "part1": "7917554176",
+      "part2": "8650695882",
+      "correct": {
+        "part1": true,
+        "part2": true
+      },
+      "runtimeMs": 374.52,
+      "memoryMB": 60.7,
+      "loc": 147,
+      "idiomatic": {
+        "score": 8,
+        "judge": "gpt-6.3-astra",
+        "notes": "Typed arrays and destructuring suit the search, though the Board class depends on the grid and dimensions stored outside it."
+      },
+      "source": "2026/day09/node/solution.js"
+    },
+    {
+      "id": "python",
+      "name": "Python",
+      "status": "solved",
+      "part1": "7917554176",
+      "part2": "8650695882",
+      "correct": {
+        "part1": true,
+        "part2": true
+      },
+      "runtimeMs": 1979,
+      "memoryMB": 29.05,
+      "loc": 146,
+      "idiomatic": {
+        "score": 9,
+        "judge": "gpt-6.3-astra",
+        "notes": "Using frozenset keys for unordered directions and tuple comparisons to rank choices makes both rules easy to read."
+      },
+      "source": "2026/day09/python/solution.py"
+    },
+    {
+      "id": "ruby",
+      "name": "Ruby",
+      "status": "solved",
+      "part1": "7917554176",
+      "part2": "8650695882",
+      "correct": {
+        "part1": true,
+        "part2": true
+      },
+      "runtimeMs": 3874,
+      "memoryMB": 178,
+      "loc": 129,
+      "idiomatic": {
+        "score": 9,
+        "judge": "gpt-6.3-astra",
+        "notes": "Predicate methods, guard clauses and Enumerable blocks keep the bitmask search readable in Ruby."
+      },
+      "source": "2026/day09/ruby/solution.rb"
+    },
+    {
+      "id": "php",
+      "name": "PHP",
+      "status": "solved",
+      "part1": "7917554176",
+      "part2": "8650695882",
+      "correct": {
+        "part1": true,
+        "part2": true
+      },
+      "runtimeMs": 3677,
+      "memoryMB": 43.5,
+      "loc": 245,
+      "idiomatic": {
+        "score": 8,
+        "judge": "gpt-6.3-astra",
+        "notes": "Typed properties and array destructuring fit modern PHP, though the undo code relies on array length to identify each kind of change."
+      },
+      "source": "2026/day09/php/solution.php"
+    },
+    {
+      "id": "perl",
+      "name": "Perl",
+      "status": "solved",
+      "part1": "7917554176",
+      "part2": "8650695882",
+      "correct": {
+        "part1": true,
+        "part2": true
+      },
+      "runtimeMs": 795,
+      "memoryMB": 21.9,
+      "loc": 176,
+      "idiomatic": {
+        "score": 9,
+        "judge": "gpt-6.3-astra",
+        "notes": "The solver uses map, grep and hash slices naturally, though join would form the direction key more directly than a substitution."
+      },
+      "source": "2026/day09/perl/solution.pl"
+    },
+    {
+      "id": "bash",
+      "name": "Bash",
+      "status": "solved",
+      "part1": "7917554176",
+      "part2": "8650695882",
+      "correct": {
+        "part1": true,
+        "part2": true
+      },
+      "runtimeMs": 12041,
+      "memoryMB": 35.1,
+      "loc": 178,
+      "idiomatic": {
+        "score": 8,
+        "judge": "gpt-6.3-astra",
+        "notes": "The functions use mapfile, associative arrays and return statuses effectively, but the main script ignores failures from seed and solve."
+      },
+      "source": "2026/day09/bash/solution.sh"
+    },
+    {
+      "id": "clojure",
+      "name": "Clojure",
+      "status": "solved",
+      "part1": "7917554176",
+      "part2": "8650695882",
+      "correct": {
+        "part1": true,
+        "part2": true
+      },
+      "runtimeMs": 2773,
+      "memoryMB": 1341,
+      "loc": 151,
+      "idiomatic": {
+        "score": 9,
+        "judge": "gpt-6.3-astra",
+        "notes": "The search uses assoc and some to try immutable board variants while keeping array mutation local to circuit detection."
+      },
+      "source": "2026/day09/clojure/solution.clj"
+    },
+    {
+      "id": "lisp",
+      "name": "Common Lisp",
+      "status": "solved",
+      "part1": "7917554176",
+      "part2": "8650695882",
+      "correct": {
+        "part1": true,
+        "part2": true
+      },
+      "runtimeMs": 1025.21,
+      "memoryMB": 103.53,
+      "loc": 176,
+      "idiomatic": {
+        "score": 10,
+        "judge": "gpt-6.3-astra",
+        "notes": "The solver uses a saved list tail as an undo marker and handles contradictions with a well-scoped catch/throw pair."
+      },
+      "source": "2026/day09/lisp/solution.lisp"
+    },
+    {
+      "id": "coldfusion",
+      "name": "ColdFusion",
+      "status": "solved",
+      "part1": "7917554176",
+      "part2": "8650695882",
+      "correct": {
+        "part1": true,
+        "part2": true
+      },
+      "runtimeMs": 15626,
+      "memoryMB": 1430,
+      "loc": 172,
+      "idiomatic": {
+        "score": 7,
+        "judge": "gpt-6.3-astra",
+        "notes": "CFScript array methods and local variables fit the language, but numbered fields in the undo records obscure what each change restores."
+      },
+      "source": "2026/day09/coldfusion/solution.cfm"
+    }
+  ],
+  "updatedAt": "2026-12-14T13:37:45Z"
+}
